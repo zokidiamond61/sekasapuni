@@ -52,7 +52,7 @@ h1{margin:18px 0 0;font-size:clamp(56px,7vw,110px);line-height:.92;letter-spacin
 .pn{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:clamp(50px,7vw,90px)}
 .pn a{display:flex;flex-direction:column;gap:4px;padding:22px 26px;border-radius:22px;background:var(--card);border:1px solid var(--ln);text-decoration:none;transition:border-color .3s,transform .3s}.pn a:hover{border-color:rgba(123,94,167,.45);transform:translateY(-3px)}
 .pn small{font-size:13px;color:var(--mu);font-weight:600}.pn b{font-size:24px;letter-spacing:-.02em}.pn .nx{text-align:right}
-footer{padding:30px 0;text-align:center;font-size:14px;color:var(--mu)}
+footer{margin-top:20px;padding:28px 24px 40px;border-top:1px solid var(--ln,#e3dbee);display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;font-size:14px;line-height:1.4;color:var(--mu)}footer img{height:58px;width:auto;margin-bottom:8px}
 @media(max-width:860px){header .wrap{height:76px}header img{height:54px}.pg{grid-template-columns:1fr}.im{position:relative;top:0}.pn b{font-size:19px}.pn a{padding:16px 18px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -60,7 +60,7 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--mu)}
 <body>
 <header><div class="wrap"><a href="index.html" aria-label="SEKA, početna"><img src="logo.png" alt="SEKA homemade soap"></a><a class="back" id="back" href="index.html#proizvodi">← Svi proizvodi</a></div></header>
 <main><div class="wrap" id="app"></div></main>
-<footer>© SEKA <span class="yr">2026</span>. Sva prava zadržana · Dizajn i izrada: <a href="https://zoricakolundzija.com">Zorica Kolundžija</a></footer>
+<footer><img src="logo.png" alt="SEKA"><span>© SEKA <span class="yr">2026</span>. Sva prava zadržana</span><span>Dizajn i izrada: <a href="https://zoricakolundzija.com">Zorica Kolundžija</a></span></footer>
 <script>
 const P=[
  {n:'Marta',k:'Lavanda',c:'sapun',t:'Kozje mlijeko',d:'Biljna ulja, kozje mlijeko, eterično ulje lavande i suha lavanda.',img:''},
