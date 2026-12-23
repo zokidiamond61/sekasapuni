@@ -141,6 +141,7 @@ body.lock{overflow:hidden}.nav.mo{background:transparent!important;border-color:
 .mg{display:flex;flex:none;animation:mq var(--dur,60s) linear infinite}
 .mi{flex:none;padding:0 32px;display:flex;align-items:center;height:44px;font:600 22px 'Plus Jakarta Sans',system-ui,sans-serif;letter-spacing:-.02em;color:rgba(80,60,110,.55);white-space:nowrap}
 .mi i{font:italic 400 26px 'Instrument Serif',serif;margin-left:8px;color:rgba(123,94,167,.6)}
+.ms{flex:none;align-self:center;color:var(--ac,#7b5ea7);font-size:15px;line-height:1}.pm{margin:12px 0 6px!important;line-height:1.9!important}.pm span{font-weight:600;color:var(--ink)}.pm b{color:var(--ac,#7b5ea7);font-size:.75em;margin:0 6px}
 @keyframes mq{to{transform:translateX(-100%)}}
 @media(max-width:1279px){.trusted{padding-bottom:64px}}@media(max-width:639px){.trusted{padding-bottom:48px}.mi{padding:0 16px;font-size:17px}.mi i{font-size:20px}}
 @media (prefers-reduced-motion:reduce){.mg{animation:none}}
@@ -427,9 +428,11 @@ const N=[
  {img:'n-simpozij.jpg',ext:1,h:'SEKA sapuni na međunarodnom simpozijumu',p:'Za Prvi međunarodni medicinski simpozijum Prijedor 2025, u saradnji sa Potkozarskom kućom, SEKA je izradila sapune u lanenim vrećicama, kao poklon za učesnike simpozijuma.',l:'https://seesrpska.com/kvalitet/prirodno-domace-i-prepoznato-seka-sapuni-na-medunarodnom-simpozijumu-4-10-2025',lt:'Pročitaj članak'},
 ];
 
+/* PRODAJNA MJESTA: ovdje se dodaju i brisu, mijenja se i traka i odgovor u pitanjima */
+const M=['Potkozarska Kuća Prijedor','Gradska apoteka Prijedor','Bio Corner Prijedor','Melisa Bio shop Prijedor','Medicus apoteka (N5) Prijedor','Medicus apoteka Kozarac','Krajiška kuća Banja Luka','Biljna apoteka Dr Dijana Stanetić Banja Luka','Nomad caffee bar Banja Luka','Didaco Boska Banja Luka','Kuća Podgrmeča Novi Grad','Stojaković zdrava hrana Novi Grad','Medicus apoteka N3 Novi Grad','Kuća Lijevča Gradiška','Didaco Bijeljina','Didaco Čelinac','Didaco Ključ','Didaco Sanski Most','Krajiška kuća Trebinje','Orašnica Tuzla','Posavska kuća Derventa','Zapapi Duty Free Shop na Aerodromu Banja Luka'];
 const F=[
  ['Kako mogu naručiti?','Pošaljite poruku na Viber ili WhatsApp, pozovite 065 430 515, pišite na e-mail ili se javite na Facebooku i Instagramu. Vaš SEKA sapun stiže na vašu adresu, gdje god se nalazili u BiH.',`<div class="fqb"><a class="hb2" href="viber://chat?number=%2B38765430515"><svg viewBox="0 0 24 24" class="vbi"><path d="M11.4 1.5C8 1.5 4.2 2 2.6 5.3 1.5 7.6 1.5 11 1.6 13.4c.1 2.6.9 5 3.4 6.4v3a.6.6 0 0 0 1 .4l2.7-2.8c1 .1 2 .1 3 .1 3.3 0 7-.6 8.6-3.8 1.1-2.3 1.2-5.6 1-8-.1-2.6-1-5.2-3.6-6.4C16.4 1.6 13.7 1.5 11.4 1.5z" fill="#7360f2"/><path d="M8.3 6.2c.3-.2.8-.2 1 .1l1.1 1.6c.2.3.2.8-.1 1l-.6.5c-.2.2-.2.4-.1.7.6 1.3 1.6 2.3 2.9 2.9.3.1.5.1.7-.1l.5-.6c.3-.3.7-.3 1-.1l1.6 1.1c.3.2.4.7.1 1l-.6.7c-.5.6-1.3.8-2 .5-2.7-1.1-4.8-3.2-5.9-5.9-.3-.7-.1-1.5.5-2l.6-.6z" fill="#fff"/></svg>Viber</a><a class="hb2" href="https://wa.me/38765430515?text=Zdravo%20Seka%2C%20pi%C5%A1em%20sa%20sajta.%20Zanima%20me%20"><svg viewBox="0 0 24 24" class="vbi"><path d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2z" fill="#25d366"/><path d="M8.6 7.1c.2-.4.4-.4.7-.4h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.2.3 0 .6.7 1.2 1.7 2.1 3 2.7.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.2.5.3.1.3.1.9-.2 1.5-.3.6-1.4 1.1-1.9 1.2-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-2.9-1.3-4.8-4.2-5-4.4-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5z" fill="#fff"/></svg>WhatsApp</a></div>`],
- ['Gdje mogu kupiti SEKA proizvode?','U radionici u Prijedoru, u Bio Corneru u Prijedoru, u Nomad Coffee & Shopu i biljnoj apoteci dr Dijana Stanetić u Banjoj Luci, u Potkozarskoj kući i u specijalizovanim radnjama u Bijeljini, Ključu, Sanskom Mostu, Sarajevu, Tuzli i Trebinju.'],
+ ['Gdje mogu kupiti SEKA proizvode?','U radionici u Prijedoru i na ovim prodajnim mjestima:',`<p class="pm">${M.map(m=>`<span>${m}</span>`).join(' <b aria-hidden="true">✱</b> ')}</p>`],
  ['Koji sapun je za mene?','Za normalnu i mješovitu kožu: Marta, Luna i Kira. Za kožu sklonu isušivanju: Emina. Za mješovitu i masniju kožu: Jakša i Viktor. Za piling: Filip, Oliver i Miriam. Ako niste sigurni, javite se i Seka će vam preporučiti.'],
  ['Pravite li poklon pakete?','Da. SEKA paketi su omiljen poklon za poslovne partnere, praznike i vjenčanja. Paket se slaže po dogovoru.'],
  ['Koji sapuni su veganski?','Kira, Luna, Filip, Oliver i Miriam su veganski, napravljeni od biljnih ulja, bez kozjeg mlijeka.']
@@ -469,11 +472,10 @@ const closeN=()=>{mod.classList.remove('on');document.body.style.overflow='';las
 nw.addEventListener('click',e=>{const b=e.target.closest('button.more');if(b)openN(+b.dataset.n,b)});
 $('#mx').onclick=closeN;mod.addEventListener('click',e=>{if(e.target===mod)closeN()});addEventListener('keydown',e=>{if(e.key==='Escape'&&mod.classList.contains('on'))closeN()});
 
-/* traka prodajnih mjesta */
-const M=[['Prijedor','Bio Corner'],['Banja Luka','Nomad Coffee & Shop'],['Banja Luka','Biljna apoteka'],['Potkozarska kuća',''],['Bijeljina',''],['Ključ',''],['Sanski Most',''],['Sarajevo',''],['Tuzla',''],['Trebinje','']];
-const grp=k=>`<div class="mg"${k?' aria-hidden="true"':''}>${M.map(m=>`<div class="mi">${m[0]}${m[1]?`<i>${m[1]}</i>`:''}</div>`).join('')}</div>`;
+/* traka prodajnih mjesta (lista M je iznad, kod pitanja) */
+const grp=k=>`<div class="mg"${k?' aria-hidden="true"':''}>${M.map(m=>`<div class="mi">${m}</div><span class="ms" aria-hidden="true">✱</span>`).join('')}</div>`;
 $('#mq').innerHTML=grp(0)+grp(1);
-const g0=$('#mq .mg'),setD=()=>$('#mq').style.setProperty('--dur',g0.getBoundingClientRect().width/20+'s');
+const g0=$('#mq .mg'),setD=()=>$('#mq').style.setProperty('--dur',g0.getBoundingClientRect().width/45+'s');
 new ResizeObserver(setD).observe(g0);setD();
 $$('#mq .mg').forEach(g=>g.style.animationDuration='var(--dur)');
 
