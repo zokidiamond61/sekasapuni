@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SEKA · Domaći sapuni iz Prijedora</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<meta name="description" content="SEKA, ručno rađeni prirodni sapuni, deo stikovi i šumeće bombice iz Prijedora. Od 2019.">
+<link rel="canonical" href="https://sekasapuni.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SEKA · Domaći sapuni iz Prijedora">
+<meta property="og:description" content="SEKA, ručno rađeni prirodni sapuni, deo stikovi i šumeće bombice iz Prijedora. Od 2019.">
+<meta property="og:url" content="https://sekasapuni.com/">
+<meta property="og:image" content="https://sekasapuni.com/og.jpg">
+<meta property="og:locale" content="sr_BA">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Store", "name": "SEKA", "alternateName": "SEKA sapuni", "url": "https://sekasapuni.com/", "logo": "https://sekasapuni.com/icon-512.png", "image": "https://sekasapuni.com/og.jpg", "description": "SEKA, ručno rađeni prirodni sapuni, deo stikovi i šumeće bombice iz Prijedora. Od 2019.", "telephone": "+38765430515", "email": "seka.homemade.soap@gmail.com", "foundingDate": "2019", "founder": {"@type": "Person", "name": "Mladena Stupar"}, "address": {"@type": "PostalAddress", "streetAddress": "Branislava Nušića 30", "addressLocality": "Prijedor", "postalCode": "79101", "addressCountry": "BA"}, "geo": {"@type": "GeoCoordinates", "latitude": 44.98093, "longitude": 16.71164}, "sameAs": ["https://www.facebook.com/seka.soap", "https://www.instagram.com/sekasoap"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* bež kao sapun i blago ljubičasto: bež pozadina, svijetla lavanda za sekcije i meni, ljubičasti akcent */
+:root{--bg:#ece3d0;--bg2:#f6f2fb;--card:#f8f4ea;--ink:#211c27;--mu:#6c6475;--ln:rgba(95,70,130,.14);--ac:#7b5ea7;--lv:#e9e0f5;--r:22px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(38px,5vw,64px)}
+em{font:italic 400 1.08em 'Instrument Serif',Georgia,serif;letter-spacing:-.01em;color:var(--ac)}
+p{margin:0 0 14px;max-width:60ch}a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,18px)}
+.sec{padding:clamp(48px,5.5vw,84px) 0;scroll-margin-top:calc(16px - clamp(48px,5.5vw,84px))}
+.hd{text-align:left;max-width:760px;margin:0 0 clamp(40px,5vw,64px)}
+.hd p{margin:18px auto 0;color:var(--mu)}
+.tag{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:40px;background:var(--lv);border:1px solid var(--ln);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
+.tag i{width:7px;height:7px;border-radius:50%;background:var(--ac)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 26px;border-radius:14px;font:600 16px 'Plus Jakarta Sans',system-ui,sans-serif;text-decoration:none;cursor:pointer;border:1px solid var(--ink);transition:transform .25s,background .25s,color .25s}
+.btn.k{background:var(--ink);color:#fff}.btn.k:hover{transform:translateY(-2px);background:var(--ac);border-color:var(--ac)}
+.btn.o{background:transparent;color:var(--ink)}.btn.o:hover{background:var(--ink);color:#fff}
+.btn span{transition:transform .25s}.btn:hover span{transform:translateX(4px)}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.rv{transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}.rv.pre{opacity:0;transform:translateY(36px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:40;background:rgba(233,224,245,.94);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+.nav.s{border-color:var(--ln)}
+.nav .wrap{display:flex;align-items:center;gap:24px;height:96px}
+.lg{display:block;line-height:0}.lg img{height:78px;width:auto;transition:filter .3s}
+.nav ul{display:flex;gap:40px;margin:0 auto;padding:0;list-style:none}
+.nav ul a{text-decoration:none;font-size:19px;font-weight:600;color:var(--ink);transition:color .2s}.nav ul a:hover{color:var(--ink)}
+.nav .btn{min-height:50px;padding:0 24px;font-size:16px}
+.tube{position:relative;display:flex;gap:4px;margin:0 auto;padding:6px;border-radius:999px;background:rgba(255,255,255,.55);border:1px solid rgba(123,94,167,.18);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 10px 30px -18px rgba(70,40,110,.5)}
+.tube a{position:relative;z-index:1;display:flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;text-decoration:none;font-size:17px;font-weight:600;color:var(--mu);transition:color .3s}
+.tube a:hover{color:var(--ink)}.tube a.on{color:var(--ac)}
+.tube svg{display:none;width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.lamp{position:absolute;z-index:0;top:6px;bottom:6px;left:0;width:0;border-radius:999px;background:rgba(123,94,167,.12);transition:left .5s cubic-bezier(.3,1.3,.5,1),width .5s cubic-bezier(.3,1.3,.5,1),opacity .3s;opacity:0;pointer-events:none}
+.lamp b{position:absolute;top:-7px;left:50%;width:34px;height:4px;margin-left:-17px;border-radius:0 0 6px 6px;background:var(--ac)}
+.lamp b::before{content:"";position:absolute;left:-14px;right:-14px;top:0;height:22px;border-radius:50%;background:rgba(123,94,167,.35);filter:blur(9px)}
+.lamp b::after{content:"";position:absolute;left:-4px;right:-4px;top:0;height:14px;border-radius:50%;background:rgba(160,120,220,.45);filter:blur(5px)}
+.nav:not(.s) .tube{background:rgba(255,255,255,.45)}
+.bur{display:none}
+.hcta{position:absolute;z-index:2;left:0;right:0;bottom:clamp(28px,4vh,44px);display:flex;flex-direction:column;align-items:center;gap:14px;padding:0 20px;text-align:center;animation:fu 1s 1.6s both}
+.hcta p{margin:0;white-space:nowrap;font-size:13px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#4a3d5c;background:rgba(255,255,255,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:7px 16px;border-radius:30px}
+.hcta div,.mmf{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.hb1,.hb2{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 28px;border-radius:999px;font-size:17px;font-weight:600;text-decoration:none;transition:transform .25s,box-shadow .25s,background .25s}
+.hb1{background:var(--ac);color:#fff;box-shadow:0 14px 30px -12px rgba(90,60,140,.7)}.hb1:hover{background:#674a93;transform:translateY(-3px)}.hb1 span{transition:transform .25s}.hb1:hover span{transform:translateX(4px)}
+.hb2{background:rgba(255,255,255,.88);color:var(--ink);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 10px 24px -14px rgba(60,40,90,.45)}.hb2:hover{background:#fff;transform:translateY(-3px)}
+.vbi{width:24px;height:24px}
+.mm{display:none}
+@media(max-width:860px){.nav,.nav.s{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}.lg img{height:62px}
+.tube{display:none}
+.bur{display:grid;place-content:center;gap:6px;margin-left:auto;width:52px;height:52px;border:0;border-radius:50%;background:var(--ink);cursor:pointer;position:relative;z-index:90}
+.bur i{display:block;width:22px;height:2px;border-radius:2px;background:#fff;transition:transform .35s,opacity .25s}
+.bur[aria-expanded=true]{background:#fff}.bur[aria-expanded=true] i{background:var(--ink)}
+.bur[aria-expanded=true] i:nth-child(1){transform:translateY(8px) rotate(45deg)}.bur[aria-expanded=true] i:nth-child(2){opacity:0}.bur[aria-expanded=true] i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.mm{display:flex;flex-direction:column;justify-content:space-between;position:fixed;inset:0;z-index:39;padding:120px 28px 36px;background:linear-gradient(160deg,#e9e0f5,#f6f2fb 60%,#ece3d0);clip-path:circle(0 at calc(100% - 46px) 48px);transition:clip-path .7s cubic-bezier(.7,0,.2,1);visibility:hidden}
+.mm.on~*{}.mm.on{clip-path:circle(150% at calc(100% - 46px) 48px);visibility:visible}
+.mm nav{display:flex;flex-direction:column}
+.mm nav a{display:flex;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid rgba(123,94,167,.18);font:italic 400 44px/1.05 'Instrument Serif',Georgia,serif;color:var(--ink);text-decoration:none;opacity:0;transform:translateY(24px);transition:opacity .5s,transform .5s,color .2s}
+.mm nav a small{font:600 12px 'Plus Jakarta Sans',system-ui,sans-serif;letter-spacing:.1em;color:var(--ac);font-style:normal}
+.mm nav a:active{color:var(--ac)}
+.mm.on nav a{opacity:1;transform:none}
+.mm.on nav a:nth-child(1){transition-delay:.25s}.mm.on nav a:nth-child(2){transition-delay:.31s}.mm.on nav a:nth-child(3){transition-delay:.37s}.mm.on nav a:nth-child(4){transition-delay:.43s}.mm.on nav a:nth-child(5){transition-delay:.49s}
+.mmf{justify-content:flex-start;opacity:0;transition:opacity .5s .55s}.mm.on .mmf{opacity:1}.mmf a{flex:1;justify-content:center;white-space:nowrap;background:#fff;box-shadow:0 10px 24px -14px rgba(60,40,90,.45)}
+body.lock{overflow:hidden}.nav.mo{background:transparent!important;border-color:transparent!important}.nav.mo .lg img{filter:none}
+.hcta{bottom:48px}.hcta p{font-size:11px;letter-spacing:.14em}.hb1,.hb2{min-height:52px;padding:0 22px;font-size:16px}.hcta .hb2{display:none}.scr{display:none}}
+@media(max-width:360px){.mm nav a{font-size:38px}}
+</style>
+<nav class="nav" id="nav"><div class="wrap"><a class="lg" href="#top" aria-label="SEKA, početna"><img src="logo.png" alt="SEKA homemade soap"></a>
+<div class="tube" id="tube"><a href="#proizvodi" data-s="proizvodi"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="12" rx="3"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg><span>Proizvodi</span></a><a href="#novosti" data-s="novosti"><svg viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M8 9h5M8 13h5"/></svg><span>Novosti</span></a><a href="#prica" data-s="prica"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg><span>Moja priča</span></a><a href="#pitanja" data-s="pitanja"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.3 2.4c-.5.2-.8.6-.8 1.1v.5M12 17h.01"/></svg><span>Pitanja</span></a><a href="#kontakt" data-s="kontakt"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>Kontakt</span></a><i class="lamp" id="lamp"><b></b></i></div><button class="bur" id="bur" type="button" aria-label="Otvori meni" aria-expanded="false" aria-controls="mm"><i></i><i></i><i></i></button></div></nav>
+<div class="mm" id="mm" aria-hidden="true"><nav aria-label="Meni"><a href="#proizvodi"><small>01</small>Proizvodi</a><a href="#novosti"><small>02</small>Novosti</a><a href="#prica"><small>03</small>Moja priča</a><a href="#pitanja"><small>04</small>Pitanja</a><a href="#kontakt"><small>05</small>Kontakt</a></nav><div class="mmf"><a class="hb2" href="https://wa.me/38765430515?text=Zdravo%20Seka%2C%20pi%C5%A1em%20sa%20sajta.%20Zanima%20me%20"><svg viewBox="0 0 24 24" class="vbi"><path d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2z" fill="#25d366"/><path d="M8.6 7.1c.2-.4.4-.4.7-.4h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.2.3 0 .6.7 1.2 1.7 2.1 3 2.7.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.2.5.3.1.3.1.9-.2 1.5-.3.6-1.4 1.1-1.9 1.2-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-2.9-1.3-4.8-4.2-5-4.4-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5z" fill="#fff"/></svg>WhatsApp</a><a class="hb2" href="viber://chat?number=%2B38765430515"><svg viewBox="0 0 24 24" class="vbi"><path d="M11.4 1.5C8 1.5 4.2 2 2.6 5.3 1.5 7.6 1.5 11 1.6 13.4c.1 2.6.9 5 3.4 6.4v3a.6.6 0 0 0 1 .4l2.7-2.8c1 .1 2 .1 3 .1 3.3 0 7-.6 8.6-3.8 1.1-2.3 1.2-5.6 1-8-.1-2.6-1-5.2-3.6-6.4C16.4 1.6 13.7 1.5 11.4 1.5z" fill="#7360f2"/><path d="M8.3 6.2c.3-.2.8-.2 1 .1l1.1 1.6c.2.3.2.8-.1 1l-.6.5c-.2.2-.2.4-.1.7.6 1.3 1.6 2.3 2.9 2.9.3.1.5.1.7-.1l.5-.6c.3-.3.7-.3 1-.1l1.6 1.1c.3.2.4.7.1 1l-.6.7c-.5.6-1.3.8-2 .5-2.7-1.1-4.8-3.2-5.9-5.9-.3-.7-.1-1.5.5-2l.6-.6z" fill="#fff"/></svg>Viber</a></div></div>
+
+<style>
+.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;margin-top:-96px;background:#efd9c3}
+.hbg{position:absolute;inset:0;overflow:hidden}
+.hbg picture{display:block;height:100%}.hbg img{width:100%;height:112%;object-fit:cover;object-position:50% 45%;transform:translateY(var(--py,0));animation:hz 2.2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes hz{from{transform:scale(1.15);filter:blur(10px);opacity:.4}}
+.hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(239,217,195,.55),rgba(239,217,195,0) 18%)}
+.hct{position:absolute;z-index:1;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding:0 20px;pointer-events:none;background:radial-gradient(ellipse 46% 34% at 50% 50%,rgba(22,14,30,.58),rgba(22,14,30,.3) 60%,transparent 100%);animation:fu 1.2s .8s both}
+.hct .k1,.hct .k2{font:600 clamp(12px,1vw,15px) 'Plus Jakarta Sans',system-ui,sans-serif;letter-spacing:.42em;text-transform:uppercase;color:#f1eaf8;animation:fu 1.2s 1.3s both}
+.hct .k2{display:flex;align-items:center;gap:18px;animation-delay:1.6s}
+.hct .k2::before,.hct .k2::after{content:"";width:clamp(40px,6vw,90px);height:1px;background:rgba(255,255,255,.7)}
+.hct .t1{margin:clamp(6px,1vw,14px) 0 clamp(10px,1.4vw,20px);max-width:none;font:italic 400 clamp(64px,9.5vw,150px)/.95 'Instrument Serif',Georgia,serif;letter-spacing:-.01em;text-shadow:0 4px 40px rgba(0,0,0,.35)}
+.hct .t1 span{display:inline-block;animation:hw 1.4s cubic-bezier(.2,.7,.2,1) both}.hct .t1 span:first-child{animation-delay:1s}.hct .t1 span:last-child{animation-delay:1.2s}
+@keyframes hw{from{opacity:0;transform:translateY(40px);filter:blur(10px)}}
+.scr{position:absolute;z-index:1;left:50%;bottom:30px;margin-left:-13px;width:26px;height:42px;border:1.5px solid rgba(33,28,39,.45);border-radius:20px;animation:fu 1s 2s both}
+.scr::after{content:"";position:absolute;left:50%;top:8px;width:3px;height:8px;margin-left:-1.5px;border-radius:2px;background:var(--ink);animation:sd 1.8s ease-in-out infinite}
+@keyframes sd{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+@keyframes fu{from{opacity:0;transform:translateY(16px)}}
+.intro{position:relative;padding:clamp(56px,6.5vw,90px) 0 clamp(36px,4vw,54px);text-align:left;overflow:hidden}
+.intro::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--ln) 1px,transparent 1px),linear-gradient(90deg,var(--ln) 1px,transparent 1px);background-size:64px 64px;-webkit-mask:radial-gradient(ellipse 70% 70% at 50% 40%,#000 30%,transparent 75%);mask:radial-gradient(ellipse 70% 70% at 50% 40%,#000 30%,transparent 75%);opacity:.6;pointer-events:none}
+.intro .wrap{position:relative}
+.intro h1{font-size:clamp(46px,7.4vw,98px);margin:0;max-width:13ch}
+.intro h1 .w{display:inline-block;opacity:0;transform:translateY(24px);filter:blur(6px);transition:opacity .9s,transform .9s,filter .9s}
+.intro.go h1 .w{opacity:1;transform:none;filter:none}
+.intro .lead{margin:26px 0 0;font-size:clamp(18px,1.6vw,21px);color:var(--mu);max-width:62ch}
+.intro .cta{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:12px;margin-top:34px}
+.intro .note{margin:16px 0 0;font-size:14px;color:var(--mu)}
+.nav:not(.s){background:transparent;backdrop-filter:none}
+@media(max-width:700px){.hbg img{object-position:50% 50%}.hcap{grid-template-columns:1fr auto;bottom:28px}.hcap .hsp{display:none}</style>
+<header class="hero" id="top"><div class="hbg"><picture><source media="(max-width:700px)" srcset="heder-telefon.jpg"><img id="shot" src="heder.jpg" alt="SEKA sapun sa lavandom, ružmarinom, eteričnim uljem i kozjim mlijekom" fetchpriority="high"></picture></div>
+
+<div class="hcta"><div><a class="hb1" href="#proizvodi">Pogledaj sapune <span>→</span></a><a class="hb2" href="viber://chat?number=%2B38765430515"><svg viewBox="0 0 24 24" class="vbi"><path d="M11.4 1.5C8 1.5 4.2 2 2.6 5.3 1.5 7.6 1.5 11 1.6 13.4c.1 2.6.9 5 3.4 6.4v3a.6.6 0 0 0 1 .4l2.7-2.8c1 .1 2 .1 3 .1 3.3 0 7-.6 8.6-3.8 1.1-2.3 1.2-5.6 1-8-.1-2.6-1-5.2-3.6-6.4C16.4 1.6 13.7 1.5 11.4 1.5z" fill="#7360f2"/><path d="M8.3 6.2c.3-.2.8-.2 1 .1l1.1 1.6c.2.3.2.8-.1 1l-.6.5c-.2.2-.2.4-.1.7.6 1.3 1.6 2.3 2.9 2.9.3.1.5.1.7-.1l.5-.6c.3-.3.7-.3 1-.1l1.6 1.1c.3.2.4.7.1 1l-.6.7c-.5.6-1.3.8-2 .5-2.7-1.1-4.8-3.2-5.9-5.9-.3-.7-.1-1.5.5-2l.6-.6z" fill="#fff"/></svg>Piši Seki na Viber</a></div></div>
+</header>
+
+<section class="intro" id="uvod"><div class="wrap">
+  <h1 id="h1">Prirodna njega, napravljena <em>rukom</em></h1>
+  <p class="lead rv">U maloj radionici u Prijedoru nastaju ručno rađeni sapuni od pažljivo biranih biljnih sastojaka, kozjeg mlijeka i mirisnih eteričnih esencija. Svaki sapun nosi ime nekoga posebnog i svoju malu priču, nastalu iz ljubavi prema prirodi, ručnom stvaralaštvu i ljepoti jednostavnih stvari.</p>
+</div></section>
+
+<style>
+.trusted{display:flex;flex-direction:column;align-items:center;gap:26px;padding:0 0 80px;overflow:hidden}
+.trusted h2{font:600 16px/24px 'Plus Jakarta Sans',system-ui,sans-serif;letter-spacing:0;color:var(--mu)}
+.mq{display:flex;width:100%;-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.mg{display:flex;flex:none;animation:mq var(--dur,60s) linear infinite}
+.mi{flex:none;padding:0 32px;display:flex;align-items:center;height:44px;font:600 22px 'Plus Jakarta Sans',system-ui,sans-serif;letter-spacing:-.02em;color:rgba(80,60,110,.55);white-space:nowrap}
+.mi i{font:italic 400 26px 'Instrument Serif',serif;margin-left:8px;color:rgba(123,94,167,.6)}
+@keyframes mq{to{transform:translateX(-100%)}}
+@media(max-width:1279px){.trusted{padding-bottom:64px}}@media(max-width:639px){.trusted{padding-bottom:48px}.mi{padding:0 16px;font-size:17px}.mi i{font-size:20px}}
+@media (prefers-reduced-motion:reduce){.mg{animation:none}}
+</style>
+<section class="trusted" aria-label="Gdje kupiti SEKA proizvode">
+<div class="mq" id="mq"></div></section>
+
+<style>
+#proizvodi{background:var(--bg2)}
+.flt{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:-20px 0 40px}
+.flt button{min-height:42px;padding:0 18px;border-radius:40px;border:1px solid var(--ln);background:var(--card);font:500 15px 'Plus Jakarta Sans',system-ui,sans-serif;color:var(--mu);cursor:pointer;transition:all .25s}
+.flt button:hover{color:var(--ink)}
+.flt button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.pc{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--ln);border-radius:var(--r);overflow:hidden;transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s,opacity .4s}
+.pc:hover{transform:translateY(-6px);box-shadow:0 24px 40px -28px rgba(40,30,10,.45)}
+.pc.hide{display:none}
+.pc{position:relative;--x:-999px;--y:-999px;--h:calc(255 + var(--xp,.5)*70)}
+.pc::before,.pc::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:3;opacity:0;transition:opacity .35s}
+.pc::before{padding:3px;background:radial-gradient(280px circle at var(--x) var(--y),hsl(var(--h) 85% 58%),hsl(var(--h) 85% 72% / .7) 35%,transparent 70%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.pc::after{background:radial-gradient(300px circle at var(--x) var(--y),hsl(var(--h) 85% 72% / .32),transparent 65%)}
+.pc:hover::before,.pc:hover::after{opacity:1}
+@media(hover:none){.pc::before,.pc::after{display:none}}
+
+.pim{position:relative;aspect-ratio:1/1;background:var(--bg2);display:grid;place-items:center;overflow:hidden}
+.pim img{width:100%;height:100%;object-fit:contain;padding:8px;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.pc:hover .pim img{transform:scale(1.05)}
+.pim.ph{background:repeating-linear-gradient(135deg,var(--bg2) 0 14px,var(--lv) 14px 28px)}
+.pim.ph b{font:italic 400 64px 'Instrument Serif',serif;color:rgba(123,94,167,.45)}
+.pim.ph small{position:absolute;bottom:12px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
+.pim .ty{position:absolute;top:12px;left:12px;padding:5px 11px;border-radius:30px;background:#fff;border:1px solid var(--ln);font-size:12px;font-weight:600;color:var(--mu)}
+.pb{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}
+.pb h3{font-size:24px;letter-spacing:-.02em}
+.pb .k{font:italic 400 19px 'Instrument Serif',serif;color:var(--ac);margin:2px 0 10px}
+.pb p{font-size:14.5px;color:var(--mu);margin:0}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:720px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pb{padding:16px}.pb h3{font-size:20px}}
+</style>
+<style>
+.swh{display:grid;grid-template-columns:1fr auto;align-items:end;gap:10px 40px;margin-bottom:clamp(40px,6vw,80px)}
+.swh .tag{grid-column:1/-1;justify-self:start}
+.swt{margin:0;font:600 clamp(64px,11vw,170px)/.9 'Plus Jakarta Sans',system-ui,sans-serif;letter-spacing:-.045em;color:var(--ink)}
+@media(min-width:861px){.swt{white-space:nowrap;font-size:clamp(64px,8vw,128px)}}.swt em{font:italic 400 1.08em 'Instrument Serif',Georgia,serif;letter-spacing:-.02em;color:var(--ac)}
+.swh p{max-width:30ch;margin:0 0 14px;color:var(--mu);font-size:17px}
+.swl{position:relative}
+.sw{position:sticky;top:110px;height:calc(100svh - 140px);min-height:480px;margin-bottom:28px;transform-origin:50% 0;will-change:transform}
+.swc{position:relative;height:100%;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,48px);padding:clamp(20px,2.4vw,34px);border-radius:28px;background:var(--card);border:1px solid var(--ln);box-shadow:0 -20px 50px -30px rgba(60,40,90,.35);overflow:hidden}
+.swc::after{content:"";position:absolute;inset:0;background:#1d1626;opacity:var(--dim,0);pointer-events:none;border-radius:inherit}
+.swi{display:flex;flex-direction:column;justify-content:space-between;padding:clamp(4px,1vw,14px)}
+.swc{text-decoration:none;color:inherit;cursor:pointer;transition:border-color .3s}.swc:hover{border-color:rgba(123,94,167,.45)}
+.swf{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:20px}
+.swgo{display:inline-flex;flex-shrink:0;white-space:nowrap;align-items:center;gap:10px;padding:12px 22px;border-radius:999px;background:var(--ac);color:#fff;font-weight:600;font-size:15px;transition:background .25s}.swgo b{transition:transform .25s}.swc:hover .swgo{background:#674a93}.swc:hover .swgo b{transform:translateX(4px)}.swc:hover .swm img{filter:brightness(1.04)}
+.swf i{font-style:normal;padding:6px 14px;border-radius:30px;background:#fff;border:1px solid var(--ln);letter-spacing:.04em;font-size:13px;color:var(--ink)}
+.swi h3{margin:0;padding-top:clamp(6px,1.4vw,18px);font:600 clamp(44px,5.6vw,96px)/.95 'Plus Jakarta Sans',system-ui,sans-serif;letter-spacing:-.04em;color:var(--ink)}
+.swi .swk{display:block;margin-top:10px;font:italic 400 clamp(24px,2.4vw,38px)/1.1 'Instrument Serif',Georgia,serif;color:var(--ac)}
+.swi p{margin:18px 0 0;max-width:36ch;font-size:clamp(15px,1.15vw,18px);line-height:1.6;color:var(--mu)}
+.swm{position:relative;border-radius:20px;overflow:hidden;background:var(--tint)}
+.swm>div{position:absolute;inset:0;transform:scale(var(--s,.4));transform-origin:50% 60%;border-radius:20px;overflow:hidden;transition:transform .12s linear}
+.swm img{width:100%;height:100%;object-fit:cover;transform:scale(calc(1.25 - var(--s,.4)*.25))}
+.swm .ph{display:grid;place-items:center;height:100%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.55),transparent 60%),var(--tint)}
+.swm .ph b{font:italic 400 clamp(140px,18vw,300px)/1 'Instrument Serif',Georgia,serif;color:rgba(255,255,255,.75);text-shadow:0 10px 40px rgba(0,0,0,.12)}
+.swm .ph small{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.9);background:rgba(0,0,0,.12);padding:6px 14px;border-radius:30px}
+.sw.dk .ph b{color:rgba(255,255,255,.55)}
+@media(max-width:860px){.swh{grid-template-columns:1fr}.swh p{margin:0}
+.sw{top:96px;height:auto;min-height:0;margin-bottom:18px}
+.swc{grid-template-columns:1fr;grid-template-rows:auto auto;gap:14px;padding:16px;border-radius:24px}
+.swm{order:-1;aspect-ratio:1;height:auto;min-height:0}
+.swi{flex-direction:row;align-items:center;padding:4px 4px 4px 8px;justify-content:space-between;gap:10px}.swi h3{font-size:clamp(20px,5.8vw,40px);line-height:1;white-space:nowrap}.swgo{padding:10px 16px!important;font-size:14px!important;gap:6px}.swi>div:first-child{flex:1}.swi h3{padding-top:0}.swf{margin-top:0}.swgo{padding:10px 18px;font-size:14px}.swi p{margin-top:8px}}
+</style>
+<section class="sec sw-sec" id="proizvodi"><div class="wrap">
+  <div class="swh"><span class="tag rv"><i></i>Proizvodi</span><h2 class="swt rv">SEKA <em>sapuni</em></h2><p class="rv">Sapuni, piling sapuni, deo stikovi i šumeće bombice. Samo biljna ulja, eterična ulja i suho bilje.</p></div>
+  <div class="swl" id="swl"></div>
+</div></section>
+
+<style>
+.nwrap{position:relative;padding:0 76px}
+.nw{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding:4px 2px 8px;cursor:grab}
+.nw::-webkit-scrollbar{display:none}
+.nw.drag{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto}
+.nc{flex:0 0 calc((100% - 36px)/3);scroll-snap-align:start;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--ln);border-radius:var(--r);padding:0 28px 30px;overflow:hidden;min-height:290px;transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s;user-select:none}
+.nc:hover{transform:translateY(-6px);box-shadow:0 24px 40px -28px rgba(60,40,90,.35)}
+.nc .ni{margin:0 -28px 24px;aspect-ratio:16/10;overflow:hidden;background:repeating-linear-gradient(135deg,var(--bg2) 0 14px,var(--lv) 14px 28px)}
+.nc .ni{position:relative}.nc .pl{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(255,255,255,.9);box-shadow:0 10px 30px rgba(0,0,0,.25);transition:transform .3s}.nc .pl::after{content:"";position:absolute;left:26px;top:20px;border-left:18px solid var(--ac);border-top:12px solid transparent;border-bottom:12px solid transparent}.nc:hover .pl{transform:scale(1.1)}.nc .ni .cr{position:absolute;right:10px;bottom:8px;padding:3px 8px;border-radius:10px;background:rgba(0,0,0,.45);color:#fff;font-size:11px}
+.nc .ni img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;transition:transform .7s cubic-bezier(.2,.7,.2,1)}.nc:hover .ni img{transform:scale(1.05)}
+.nc h3{font-size:24px;letter-spacing:-.02em;margin:0 0 14px}
+.nc p{font-size:15px;color:var(--mu);margin:0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.nc .more{text-decoration:none;margin-top:auto;padding-top:24px;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:none;border:0;padding-left:0;font:600 15px 'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ac);cursor:pointer}
+.nc .more span{transition:transform .25s}.nc .more:hover span{transform:translateX(4px)}
+.narr{position:absolute;top:50%;width:56px;height:56px;margin-top:-28px;border-radius:50%;border:1px solid var(--ln);background:var(--card);color:var(--ink);font-size:22px;cursor:pointer;box-shadow:0 10px 24px -14px rgba(60,40,90,.4);transition:background .25s,color .25s,opacity .25s}
+.narr:hover{background:var(--ac);color:#fff;border-color:var(--ac)}
+.narr:disabled{opacity:.35;cursor:default;background:var(--card);color:var(--ink)}
+#np{left:0}#nn{right:0}
+.mod{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:rgba(33,28,39,.55);backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:opacity .3s}
+.mod.on{opacity:1;pointer-events:auto}
+.mod .box{position:relative;width:min(720px,100%);max-height:86vh;overflow:auto;background:var(--card);border-radius:28px;padding:clamp(30px,5vw,56px);transform:translateY(20px);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.mod.on .box{transform:none}
+.mod .mi img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px;margin-bottom:26px}
+.mod h3{font-size:clamp(28px,3.4vw,40px);margin:0 0 20px;padding-right:40px}
+.mod .txt p{color:var(--mu);max-width:none}
+.mod .x{position:absolute;z-index:2;top:18px;right:18px;background:var(--card)!important;width:44px;height:44px;border-radius:50%;border:1px solid var(--ln);background:transparent;font-size:22px;cursor:pointer}
+.mod .x:hover{background:var(--ink);color:#fff}
+@media(max-width:700px){.nwrap{padding:0 0 76px}.nw .nc{flex-basis:100%}.narr{top:auto;bottom:0;margin-top:0;width:52px;height:52px}#np{left:calc(50% - 60px)}#nn{right:calc(50% - 60px)}}
+@media(max-width:900px){.nc{flex-basis:calc((100% - 18px)/2)}}
+</style>
+<section class="sec" id="novosti"><div class="wrap">
+  <div class="hd" style="margin-bottom:36px"><span class="tag rv"><i></i>Novosti</span></div>
+  <div class="nwrap rv"><button type="button" class="narr" id="np" aria-label="Prethodna vijest">←</button><div class="nw" id="nw"></div><button type="button" class="narr" id="nn" aria-label="Sljedeća vijest">→</button></div>
+  <div class="mod" id="mod" role="dialog" aria-modal="true" aria-labelledby="mh"><div class="box"><button type="button" class="x" id="mx" aria-label="Zatvori">×</button><div class="mi" id="mi"></div><h3 id="mh"></h3><div class="txt" id="mt"></div></div></div>
+</div></section>
+
+<style>
+#prica{background:var(--bg2)}
+.ab{max-width:820px;margin:0 auto;text-align:center}.ab p{margin-left:auto;margin-right:auto}
+.ab .im{aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:repeating-linear-gradient(135deg,var(--bg) 0 14px,var(--card) 14px 28px)}
+.ab .im img{width:100%;height:100%;object-fit:cover}
+.ab h2{margin:20px 0 22px}
+.ab p{color:var(--mu)}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:30px}
+.nums div{background:var(--card);border:1px solid var(--ln);border-radius:18px;padding:18px}
+.nums b{display:block;font:italic 400 44px/1 'Instrument Serif',serif;color:var(--ink)}
+.nums span{font-size:13px;color:var(--mu)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(60px,8vw,100px)}
+.st{background:var(--card);border:1px solid var(--ln);border-radius:var(--r);padding:28px}
+.st .n{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:700;font-size:14px;margin-bottom:22px}
+.st h3{font-size:24px;margin-bottom:10px}.st p{font-size:15px;color:var(--mu);margin:0}
+@media(max-width:900px){.ab{grid-template-columns:1fr}.ab .im{max-width:460px}.steps{grid-template-columns:1fr}}
+</style>
+<style>
+#prica .mp{max-width:none;margin:0;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(30px,5vw,80px);align-items:start;text-align:left}
+#prica .mpk{margin:18px 0 0;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ac)}
+#prica .mp h2{margin:10px 0 0}
+.mpb p{margin:0 0 14px;font-size:15.5px;line-height:1.7;color:#4a4352;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.mpb p:first-child{font-size:18px;line-height:1.55;color:var(--ink)}
+.mpb:first-of-type{margin-top:28px}
+#prica blockquote{margin:30px 0;padding:24px 28px;border-left:3px solid var(--ac);border-radius:0 20px 20px 0;background:#fff;font:italic 400 clamp(22px,2.2vw,30px)/1.35 'Instrument Serif',Georgia,serif;color:var(--ink)}
+.mpe{margin:30px 0 0;font-size:clamp(26px,2.6vw,36px);font-weight:600;letter-spacing:-.02em}
+.sig{display:flex;flex-direction:column;margin-top:18px;padding-top:18px;border-top:1px solid var(--ln)}
+.sig b{font:italic 400 30px/1.1 'Instrument Serif',Georgia,serif;color:var(--ac)}
+.sig span{font-size:14px;color:var(--mu)}
+.st .sk{display:block;margin-bottom:8px;font:italic 400 30px/1.1 'Instrument Serif',Georgia,serif;color:var(--ac)}
+/* svjetlo koje prati miš preko sve tri kartice */
+.st{position:relative;--x:-999px;--y:-999px;--h:calc(255 + var(--xp,.5)*75);transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s,opacity .8s}
+.st::before,.st::after{content:"";position:absolute;inset:-1px;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .4s}
+.st::before{padding:3px;background:radial-gradient(300px circle at var(--x) var(--y),hsl(var(--h) 88% 60%),hsl(var(--h) 85% 74% / .7) 38%,transparent 72%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.st::after{background:radial-gradient(320px circle at var(--x) var(--y),hsl(var(--h) 85% 74% / .3),transparent 68%)}
+.steps.lit .st::before,.steps.lit .st::after{opacity:1}
+.steps.lit .st:hover{box-shadow:0 26px 50px -28px hsl(var(--h) 60% 45% / .55)}
+@media(hover:none){.st::before,.st::after{display:none}}
+.mpi{position:sticky;top:120px;aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:linear-gradient(160deg,#d9cbee,#efe7f9);box-shadow:0 30px 60px -40px rgba(60,40,90,.6)}
+.mpi img{width:100%;height:100%;object-fit:cover;object-position:58% 30%;display:block}
+.mph{position:relative;height:100%;display:grid;place-items:center}
+.mph b{font:italic 400 clamp(160px,18vw,280px)/1 'Instrument Serif',Georgia,serif;color:rgba(255,255,255,.8)}
+.mph small{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#fff;background:rgba(80,50,120,.25);padding:6px 14px;border-radius:30px}
+@media(max-width:860px){#prica .mp{grid-template-columns:1fr}.mpi{position:relative;top:0;order:-1;aspect-ratio:1}}
+</style>
+<section class="sec" id="prica"><div class="wrap">
+  <div class="ab mp">
+    <div class="mpt">
+      <span class="tag rv"><i></i>Moja priča</span>
+      <h2 class="rv">Iza svakog sapuna stoji <em>jedna priča.</em></h2>
+      <div class="mpb rv"><p>Moje ime je Mladena Stupar. Po struci sam diplomirani sanitarni inženjer, a po opredjeljenju zanatlija i stvaralac.</p><p>SEKA je nastala 2019. godine u Prijedoru, iz ljubavi prema ručnom radu, jednostavnosti i želje da stvaram nešto što ima smisao i svrhu. Ono što je počelo kao lično interesovanje za izradu sapuna, vremenom je preraslo u moj životni poziv – malu, autentičnu zanatsku radionicu sa certifikatom tradicionalnog zanata.</p><p>Svoje stručno znanje, interesovanje za sastojke i njihove osobine povezala sam sa ljubavlju prema stvaranju rukama. Vjerujem da vrijednost jednog proizvoda ne leži samo u onome od čega je napravljen, već i u znanju, vremenu, strpljenju i pažnji koji su utkani u njegov nastanak.</p><p>Zato svaki SEKA sapun izrađujem ručno, tradicionalnim hladnim postupkom, u malim serijama, od pažljivo odabranih sastojaka. Poštujem prirodan tok izrade i vrijeme potrebno da sapun sazri i postane ono što treba da bude. Bez sulfata, sintetičkih boja i sintetičkih mirisa, biram jednostavnost, kvalitet i autentičnost.</p><p>Ne težim masovnoj proizvodnji niti slijepo pratim prolazne trendove. Želim da sačuvam ljepotu zanata koji u savremenom svijetu polako pada u zaborav i da jednostavnom proizvodu, kakav je sapun, vratim vrijednost koju zaslužuje.</p><p>SEKA je mnogo više od imena na etiketi. Ona je odraz mojih životnih vrijednosti, istrajnosti, samostalnosti i stvaralačke slobode. Svaki sapun nosi ime nekoga ko mi je drag, jer vjerujem da iza lijepih stvari uvijek stoji neka emocija, uspomena ili priča. Tako je svaki od njih dobio svoj identitet, a moja mala radionica postala mjesto u kojem se zanat i lične priče susreću.</p></div>
+      <blockquote class="rv">Iza imena SEKA ne stoji velika fabrika, niti masovna proizvodnja. Stojim ja – jedna žena, jedna mala radionica i velika ljubav prema onome što stvaram.</blockquote>
+      <div class="mpb rv"><p>Ne pokušavam da napravim nešto što će biti kao svi drugi. Želim da stvaram nešto što će biti svoje, prepoznatljivo i vrijedno.</p></div>
+      <p class="mpe rv">SEKA – <em>Prije svega, sapun.</em></p>
+      <div class="sig rv"><b>Mladena Stupar</b><span>Osnivač i stvaralac brenda SEKA</span></div>
+    </div>
+    <div class="mpi rv"><img src="mladena.jpg" alt="Mladena Stupar, osnivač i stvaralac brenda SEKA" loading="lazy"></div>
+  </div>
+  <div class="steps">
+    <div class="st rv"><span class="sk">Sastojci</span><h3>Biljna ulja</h3><p>Osnova naših sapuna su pažljivo odabrana biljna ulja, uz dodatak domaćeg kozjeg mlijeka.</p></div>
+    <div class="st rv"><span class="sk">Mirisi</span><h3>Mirisi iz prirode</h3><p>Lavanda, ružmarin, kopriva, hibiskus, narandža i menta. Mirisni karakter naših sapuna dolazi iz pažljivo biranih eteričnih ulja.</p></div>
+    <div class="st rv"><span class="sk">Tradicija</span><h3>Ručni rad</h3><p>Svaki sapun nastaje ručno, tradicionalnim hladnim postupkom, u malim serijama, uz pažnju posvećenu svakom detalju.</p></div>
+  </div>
+</div></section>
+
+<style>
+.faq{max-width:820px;margin:0}.fqb{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 6px}.fqb .hb2{min-height:50px;padding:0 22px;font-size:15px;background:#fff;border:1px solid var(--ln)}
+.q{border-bottom:1px solid var(--ln)}
+.q button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;background:none;border:0;font:600 19px 'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);text-align:left;cursor:pointer}
+.q button i{flex:none;width:34px;height:34px;border-radius:50%;border:1px solid var(--ln);display:grid;place-items:center;font-style:normal;font-size:20px;transition:transform .3s,background .3s,color .3s}
+.q.on button i{transform:rotate(45deg);background:var(--ink);color:var(--bg)}
+.q .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s}
+.q.on .a{grid-template-rows:1fr}
+.q .a>div{overflow:hidden}.q .a p{color:var(--mu);padding-bottom:24px;margin:0}
+</style>
+<section class="sec" id="pitanja"><div class="wrap">
+  <div class="hd"><span class="tag rv"><i></i>Pitanja</span><h2 class="rv" style="margin-top:20px">Česta <em>pitanja</em></h2></div>
+  <div class="faq rv" id="faq"></div>
+</div></section>
+
+<style>
+#kontakt{padding-bottom:clamp(44px,5vw,70px)}
+.kbox{background:#e9e0f5;color:var(--ink);border-radius:32px;padding:clamp(34px,5vw,70px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);border:1px solid rgba(123,94,167,.18)}
+.kbox h2 em{color:var(--ac)}
+.kbox .tag{background:#fff}
+.kbox .lead{color:var(--mu);margin-top:20px}
+.kbox .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.kl{display:flex;flex-direction:column;gap:10px}
+.kl a{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:18px;background:rgba(255,255,255,.7);border:1px solid rgba(123,94,167,.16);text-decoration:none;transition:background .25s,transform .25s}
+.kl a:hover{background:#fff;transform:translateX(4px)}
+.kl svg{flex:none;width:22px;height:22px;stroke:var(--ac);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.kl span{flex:1}.kl small{display:block;font-size:12px;color:var(--mu);letter-spacing:.06em;text-transform:uppercase}
+.kl b{font-weight:600;font-size:16px;overflow-wrap:anywhere}
+@media(max-width:700px){.kl a{gap:12px;padding:14px 14px}.kl b{font-size:clamp(11.5px,3.35vw,14px);white-space:nowrap;overflow-wrap:normal}.kl .ar{display:none}}
+.kl .ar{font-style:normal;color:var(--ac);transition:transform .25s}.kl a:hover .ar{transform:translateX(4px)}
+.shops{padding-top:30px;border-top:1px solid rgba(123,94,167,.2);grid-column:1/-1}
+.shops small{display:block;font-size:12px;color:var(--mu);letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{padding:8px 16px;border-radius:30px;background:rgba(255,255,255,.7);border:1px solid rgba(123,94,167,.16);font-size:14px;color:var(--ink)}
+.map{position:relative;display:block;border-radius:18px;overflow:hidden;border:1px solid rgba(123,94,167,.2);height:420px;color:var(--ink);background:radial-gradient(ellipse at 50% 40%,#fbf8ff,#ece3f7)}
+.map canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y;transition:opacity .8s}.map canvas.dr{cursor:grabbing}
+.map .street{position:absolute;inset:0;clip-path:circle(0% at 50% 50%);transition:clip-path 1.6s cubic-bezier(.6,0,.2,1);pointer-events:none}.map .street .mbg{transform:scale(1.6);transition:transform 2.2s cubic-bezier(.2,.7,.2,1)}.map.st .street .mbg{transform:none}
+.map.st .street{clip-path:circle(80% at 50% 50%)}.map.st canvas{opacity:0;transition:opacity .6s 1s;pointer-events:none}
+.map .mbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;filter:saturate(.85)}.map .street .pin{opacity:0;transition:opacity .4s 1.4s}.map.st .street .pin{opacity:1}.shops .map .osm{position:absolute;right:8px;bottom:6px;margin:0;font-size:10px;letter-spacing:0;text-transform:none;color:#555;background:rgba(255,255,255,.75);padding:1px 6px;border-radius:6px}
+.map .pin{position:absolute;left:50%;top:50%;transform:translate(-50%,-100%);animation:pb 2s ease-in-out infinite}.map .pin svg{width:54px;height:54px;fill:var(--ac);filter:drop-shadow(0 8px 12px rgba(80,50,120,.35))}@keyframes pb{50%{transform:translate(-50%,-112%)}}
+.map .gtag{position:absolute;left:0;top:0;padding:6px 12px;border-radius:20px;background:var(--ink);color:#fff;font-size:13px;font-weight:600;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .4s}
+.map .mcard{position:absolute;left:50%;bottom:24px;transform:translate(-50%,20px);background:#fff;border-radius:16px;padding:14px 22px;text-align:center;box-shadow:0 12px 30px rgba(60,40,90,.15);white-space:nowrap;text-decoration:none;color:var(--ink);opacity:0;pointer-events:none;transition:opacity .6s,transform .6s}
+.map.st .mcard{opacity:1;transform:translateX(-50%);pointer-events:auto;transition-delay:1.3s}
+.map .mcard b{display:block;font-size:17px}.shops .map .mcard small{display:block;color:var(--mu);font-size:14px;letter-spacing:0;text-transform:none;margin:2px 0 6px}.map .mcard em{font:600 14px 'Plus Jakarta Sans',system-ui,sans-serif;font-style:normal;color:var(--ac)}
+.map .grep{position:absolute;right:14px;top:14px;width:42px;height:42px;border-radius:50%;border:1px solid rgba(123,94,167,.25);background:#fff;display:grid;place-items:center;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .4s,transform .3s}.map.st .grep{opacity:1;pointer-events:auto}.map .grep:hover{transform:rotate(-60deg)}
+.map .grep svg{width:20px;height:20px;stroke:var(--ac);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ib{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;transition:transform .25s,box-shadow .25s}.ib svg{width:30px;height:30px}.ib.vb{background:#7360f2}.ib.wa{background:#25d366}.ib:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(60,40,90,.22)}
+@media(max-width:900px){.kbox{grid-template-columns:1fr}.map{height:360px}.map .mcard{white-space:normal;width:calc(100% - 40px);bottom:14px;padding:10px 14px}}
+</style>
+<section class="sec" id="kontakt"><div class="wrap">
+  <div class="kbox rv">
+    <div>
+      <span class="tag"><i></i>Kontakt</span>
+      <h2 style="margin-top:20px">Javite se <em>Seki</em></h2>
+      <p class="lead">Narudžbe, poklon paketi za firme i proslave ili samo pitanje koji sapun izabrati. Vaš SEKA sapun stiže na vašu adresu, gdje god se nalazili u BiH.</p>
+      <div class="cta"><a class="btn k" href="tel:+38765430515">Pozovi <span>→</span></a><a class="ib vb" href="viber://chat?number=%2B38765430515" aria-label="Pišite nam na Viber" title="Viber"><svg viewBox="0 0 24 24"><path d="M11.4 1.5C8 1.5 4.2 2 2.6 5.3 1.5 7.6 1.5 11 1.6 13.4c.1 2.6.9 5 3.4 6.4v3a.6.6 0 0 0 1 .4l2.7-2.8c1 .1 2 .1 3 .1 3.3 0 7-.6 8.6-3.8 1.1-2.3 1.2-5.6 1-8-.1-2.6-1-5.2-3.6-6.4C16.4 1.6 13.7 1.5 11.4 1.5z" fill="#fff"/><path d="M8.3 6.2c.3-.2.8-.2 1 .1l1.1 1.6c.2.3.2.8-.1 1l-.6.5c-.2.2-.2.4-.1.7.6 1.3 1.6 2.3 2.9 2.9.3.1.5.1.7-.1l.5-.6c.3-.3.7-.3 1-.1l1.6 1.1c.3.2.4.7.1 1l-.6.7c-.5.6-1.3.8-2 .5-2.7-1.1-4.8-3.2-5.9-5.9-.3-.7-.1-1.5.5-2l.6-.6z" fill="#7360f2"/><path d="M12.6 5.6a4.6 4.6 0 0 1 4.3 4.3M12.4 7.5a2.5 2.5 0 0 1 2.4 2.4" stroke="#7360f2" stroke-width="1.1" fill="none" stroke-linecap="round"/></svg></a><a class="ib wa" href="https://wa.me/38765430515?text=Zdravo%20Seka%2C%20pi%C5%A1em%20sa%20sajta.%20Zanima%20me%20" aria-label="Pišite nam na WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2z" fill="#fff"/><path d="M8.6 7.1c.2-.4.4-.4.7-.4h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.2.3 0 .6.7 1.2 1.7 2.1 3 2.7.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.2.5.3.1.3.1.9-.2 1.5-.3.6-1.4 1.1-1.9 1.2-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-2.9-1.3-4.8-4.2-5-4.4-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5z" fill="#25d366"/></svg></a></div>
+    </div>
+    <div class="kl">
+      <a href="tel:+38765430515"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span><small>Telefon i Viber</small><b>065 430 515</b></span><i class="ar">→</i></a>
+      <a href="mailto:seka.homemade.soap@gmail.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><small>E-mail</small><b>seka.homemade.soap@gmail.com</b></span><i class="ar">→</i></a>
+      <a href="https://www.instagram.com/sekasoap/"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg><span><small>Instagram</small><b>@sekasoap</b></span><i class="ar">→</i></a>
+      <a href="https://www.facebook.com/seka.soap/"><svg viewBox="0 0 24 24"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg><span><small>Facebook</small><b>SEKA</b></span><i class="ar">→</i></a>
+      <a href="https://www.google.com/maps/search/?api=1&query=Branislava+Nu%C5%A1i%C4%87a+30+Prijedor"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span><small>Radionica</small><b>Branislava Nušića 30, Prijedor</b></span><i class="ar">→</i></a>
+    </div>
+    <div class="shops"><small>Radionica na mapi</small><div class="map" id="gmap"><div class="street" aria-hidden="true"><img class="mbg" src="prijedor-mapa.jpg" alt=""><small class="osm">© OpenStreetMap</small><span class="pin"><svg viewBox="0 0 24 24"><path d="M12 22s-8-7-8-13a8 8 0 0 1 16 0c0 6-8 13-8 13z"/><circle cx="12" cy="9" r="3" fill="#fff" stroke="none"/></svg></span></div><canvas id="glb" aria-label="Globus koji se okreće i približava Prijedoru, gdje je SEKA radionica"></canvas><span class="gtag" id="gtag">Prijedor</span><a class="mcard" href="https://www.google.com/maps/search/?api=1&query=Branislava+Nu%C5%A1i%C4%87a+30+Prijedor"><b>SEKA radionica</b><small>Branislava Nušića 30, Prijedor</small><em>Otvori u Google mapama →</em></a><button class="grep" id="grep" type="button" aria-label="Pokreni globus ponovo"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7M3 4v5h5"/></svg></button></div></div>
+  </div>
+</div></section>
+
+<style>
+footer{padding:0 0 40px}
+footer .wrap{display:flex;flex-direction:column;flex-wrap:wrap;justify-content:center;align-items:center;text-align:center;gap:10px;padding-top:28px;border-top:1px solid var(--ln);font-size:14px;color:var(--mu)}
+.fb{display:grid;grid-template-columns:auto auto;column-gap:14px;row-gap:2px;align-items:center;text-align:left}.fb img{grid-row:1/3;height:40px;width:auto}.fb>span:last-child{padding-left:18px}
+footer a{color:var(--ink);font-weight:600;text-decoration:none}footer a:hover{color:var(--ac)}
+</style>
+<footer><div class="wrap"><div class="fb"><img src="logo.png" alt="SEKA"><span>© SEKA <span class="yr">2026</span>. Sva prava zadržana</span><span>Dizajn i izrada: <a href="https://zoricakolundzija.com">Zorica Kolundžija</a></span></div></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const red=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* PROIZVODI: slika ide u polje img (npr. 'p-filip.jpg'); bez slike se prikazuje okvir "Slika uskoro" */
+const P=[
+ {n:'Marta',k:'Lavanda',c:'sapun',t:'Kozje mlijeko',d:'Biljna ulja, kozje mlijeko, eterično ulje lavande i suha lavanda.',img:''},
+ {n:'Viktor',k:'Kopriva i ružmarin',c:'sapun',t:'Kozje mlijeko',d:'Biljna ulja, kozje mlijeko, eterično ulje ružmarina, suha kopriva i ružmarin.',img:''},
+ {n:'Emina',k:'Bademovo ulje',c:'sapun',t:'Kozje mlijeko',d:'Biljna ulja, kozje mlijeko i bademovo ulje.',img:''},
+ {n:'Jakša',k:'Aktivni ugalj',c:'sapun',t:'Kozje mlijeko',d:'Biljna ulja, kozje mlijeko i aktivni ugalj.',img:''},
+ {n:'Kira',k:'Narandža i leće',c:'veg',t:'Veganski',d:'Biljna ulja, eterično ulje narandže i crveno leće.',img:''},
+ {n:'Luna',k:'Ružino drvo',c:'veg',t:'Veganski',d:'Biljna ulja, eterično ulje ružinog drveta i suhi hibiskus.',img:''},
+ {n:'Filip',k:'Kukuruzno brašno i menta',c:'piling',t:'Piling',d:'Biljna ulja, kukuruzno brašno i eterično ulje mente.',img:''},
+ {n:'Oliver',k:'Kafa i menta',c:'piling',t:'Piling',d:'Biljna ulja, kafa i eterično ulje mente.',img:''},
+ {n:'Miriam',k:'Mandarina i ovas',c:'piling',t:'Piling',d:'Biljna ulja, eterično ulje mandarine i ovsene pahuljice.',img:''},
+ {n:'Deo stik unisex',k:'Lavanda, narandža, palmarosa',c:'deo',t:'Deo stik',d:'Ši buter, rižino ulje i eterična ulja lavande, narandže i palmarose.',img:''},
+ {n:'Deo stik men',k:'Bergamot, sandal, cedar',c:'deo',t:'Deo stik',d:'Ši buter, rižino ulje i eterična ulja bergamota, sandala, cedra i lavande.',img:''},
+ {n:'Šumeće bombice',k:'Wellness pedikir',c:'well',t:'Za stopala',d:'Soda bikarbona, limunska kiselina, maslinovo ulje, eterična ulja i suho bilje.',img:''}
+];
+const C=[['sve','Sve'],['sapun','Sapuni'],['veg','Veganski'],['piling','Piling'],['deo','Deo stik'],['well','Wellness']];
+
+/* NOVOSTI: nova vijest ide na vrh liste. Polja: h = naslov, p = kratak tekst na kartici, t = cijeli tekst posta (pasusi u nizu), l i lt = link na izvor (nije obavezno) */
+const N=[
+ {img:'n-atv.jpg',vid:1,ext:1,h:'Seka u emisiji ATV jutro',p:'Mladena je u emisiji ATV jutro pokazala kako nastaju ručno rađeni prirodni sapuni i preparati za njegu kože od kozjeg mlijeka. Pogledajte prilog.',l:'https://www.facebook.com/reel/25960078100356449'},
+ {img:'n-etrafika.jpg',ext:1,h:'Sedam godina SEKA sapuna',p:'Portal eTrafika posjetio je Mladenu u radionici u Prijedoru i napisao priču o tome kako je SEKA od tetrapaka za mlijeko stigla do prodaje širom BiH.',t:[
+  'Portal eTrafika objavio je 19. novembra 2026. priču o sedam godina SEKA sapuna. Novinarka Vanja Stokić i fotograf Ajdin Kamber posjetili su Mladenu u njenoj radionici u Prijedoru.',
+  'SEKA je počela skromno. Mladena je prvo godinu dana pravila sapune kod kuće, a kalupi su joj bili prazni tetrapaci od mlijeka i soka. Uz program samozapošljavanja za mlade napisala je biznis plan i registrovala svoj posao.',
+  'Danas u ponudi ima sedam vrsta sapuna, sa kozjim mlijekom, veganske i sa biljem, zatim deo stik u kartonskoj tubi i šumeće bombice za stopala. U njima nema vještačkih boja ni mirisa, samo biljna ulja i eterična ulja.',
+  'Radionicu vodi sama. Sama proizvodnja je, kako kaže, najlakši dio posla, a najviše vremena odlazi na marketing, nabavku, pakovanje i slanje paketa.',
+  'SEKA proizvodi mogu se kupiti u Prijedoru, Banjoj Luci, Bijeljini, Ključu, Sanskom Mostu, Sarajevu, Tuzli i Trebinju, a šalju se i poštom po cijeloj BiH. Mladena pravi i poklon pakete za firme, a njeni sapuni bili su i pokloni za goste na vjenčanjima.',
+  'U planu su nove vrste sapuna, ulja za masažu i još više saradnje sa firmama.'
+ ],l:'https://etrafika.net/dosije/pristup-za-sve/100825/sedam-godina-seka-sapuna-od-tetrapaka-za-mlijeko-do-prodaje-sirom-bih/',lt:'Pročitaj cijeli članak na eTrafici'},
+ {img:'n-simpozij.jpg',ext:1,h:'SEKA sapuni na međunarodnom simpozijumu',p:'Za Prvi međunarodni medicinski simpozijum Prijedor 2025, u saradnji sa Potkozarskom kućom, SEKA je izradila sapune u lanenim vrećicama, kao poklon za učesnike simpozijuma.',l:'https://seesrpska.com/kvalitet/prirodno-domace-i-prepoznato-seka-sapuni-na-medunarodnom-simpozijumu-4-10-2025',lt:'Pročitaj članak'},
+];
+
+const F=[
+ ['Kako mogu naručiti?','Pošaljite poruku na Viber ili WhatsApp, pozovite 065 430 515, pišite na e-mail ili se javite na Facebooku i Instagramu. Vaš SEKA sapun stiže na vašu adresu, gdje god se nalazili u BiH.',`<div class="fqb"><a class="hb2" href="viber://chat?number=%2B38765430515"><svg viewBox="0 0 24 24" class="vbi"><path d="M11.4 1.5C8 1.5 4.2 2 2.6 5.3 1.5 7.6 1.5 11 1.6 13.4c.1 2.6.9 5 3.4 6.4v3a.6.6 0 0 0 1 .4l2.7-2.8c1 .1 2 .1 3 .1 3.3 0 7-.6 8.6-3.8 1.1-2.3 1.2-5.6 1-8-.1-2.6-1-5.2-3.6-6.4C16.4 1.6 13.7 1.5 11.4 1.5z" fill="#7360f2"/><path d="M8.3 6.2c.3-.2.8-.2 1 .1l1.1 1.6c.2.3.2.8-.1 1l-.6.5c-.2.2-.2.4-.1.7.6 1.3 1.6 2.3 2.9 2.9.3.1.5.1.7-.1l.5-.6c.3-.3.7-.3 1-.1l1.6 1.1c.3.2.4.7.1 1l-.6.7c-.5.6-1.3.8-2 .5-2.7-1.1-4.8-3.2-5.9-5.9-.3-.7-.1-1.5.5-2l.6-.6z" fill="#fff"/></svg>Viber</a><a class="hb2" href="https://wa.me/38765430515?text=Zdravo%20Seka%2C%20pi%C5%A1em%20sa%20sajta.%20Zanima%20me%20"><svg viewBox="0 0 24 24" class="vbi"><path d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2z" fill="#25d366"/><path d="M8.6 7.1c.2-.4.4-.4.7-.4h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.2.3 0 .6.7 1.2 1.7 2.1 3 2.7.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.2.5.3.1.3.1.9-.2 1.5-.3.6-1.4 1.1-1.9 1.2-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-2.9-1.3-4.8-4.2-5-4.4-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5z" fill="#fff"/></svg>WhatsApp</a></div>`],
+ ['Gdje mogu kupiti SEKA proizvode?','U radionici u Prijedoru, u Bio Corneru u Prijedoru, u Nomad Coffee & Shopu i biljnoj apoteci dr Dijana Stanetić u Banjoj Luci, u Potkozarskoj kući i u specijalizovanim radnjama u Bijeljini, Ključu, Sanskom Mostu, Sarajevu, Tuzli i Trebinju.'],
+ ['Koji sapun je za mene?','Za normalnu i mješovitu kožu: Marta, Luna i Kira. Za kožu sklonu isušivanju: Emina. Za mješovitu i masniju kožu: Jakša i Viktor. Za piling: Filip, Oliver i Miriam. Ako niste sigurni, javite se i Seka će vam preporučiti.'],
+ ['Pravite li poklon pakete?','Da. SEKA paketi su omiljen poklon za poslovne partnere, praznike i vjenčanja. Paket se slaže po dogovoru.'],
+ ['Koji sapuni su veganski?','Kira, Luna, Filip, Oliver i Miriam su veganski, napravljeni od biljnih ulja, bez kozjeg mlijeka.']
+];
+
+/* proizvodi */
+/* PROIZVODI: kartice se slažu jedna preko druge dok se skroluje */
+const T={'Marta':'#b9a3d9','Viktor':'#a9bf8e','Emina':'#e3c9a2','Jakša':'#4a4452','Kira':'#efae74','Luna':'#e6a2b6','Filip':'#e4c968','Oliver':'#9a6c50','Miriam':'#f0b064','Deo stik unisex':'#c4b0e2','Deo stik men':'#7b8794','Šumeće bombice':'#9fd0ca'};
+const IMG={'Marta':'p-marta.jpg','Viktor':'p-viktor.jpg','Emina':'p-emina.jpg','Jakša':'p-jaksa.jpg','Kira':'p-kira.jpg','Luna':'p-luna.jpg','Filip':'p-filip.jpg','Oliver':'p-oliver.jpg','Miriam':'p-miriam.jpg','Deo stik unisex':'p-deo-stik.jpg','Deo stik men':'p-deo-stik-muski.jpg','Šumeće bombice':'p-bombice.jpg'};
+const slug=n=>n.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/\s+/g,'-');
+$('#swl').innerHTML=P.map((p,i)=>{const im=p.img||IMG[p.n];return `<article id="p-${slug(p.n)}" class="sw${p.n==='Jakša'?' dk':''}" style="--tint:${T[p.n]||'#c9b6e4'}"><a class="swc" href="proizvod.html?p=${slug(p.n)}" aria-label="${p.n}: pogledaj proizvod"><div class="swi"><div><h3>${p.n}</h3></div><div class="swf"><span class="swgo">Saznaj više <b>→</b></span></div></div><div class="swm"><div>${im?`<img src="${im}" alt="SEKA ${p.n}" loading="lazy">`:`<div class="ph"><b>${p.n[0]}</b><small>Slika uskoro</small></div>`}</div></div></a></article>`}).join('');
+(()=>{const S=[...document.querySelectorAll('.sw')],min=.4,red=matchMedia('(prefers-reduced-motion: reduce)').matches;let tk=0;
+const up=()=>{tk=0;const vh=innerHeight;S.forEach((el,i)=>{const r=el.getBoundingClientRect(),m=el.querySelector('.swm');
+ const en=red?1:Math.max(0,Math.min(1,(vh-r.top)/(vh*.75)));m.style.setProperty('--s',(min+(1-min)*en).toFixed(3));
+ const nx=S[i+1];let q=0;if(nx){const t=nx.getBoundingClientRect().top;q=Math.max(0,Math.min(1,(r.bottom+28-t)/(r.height)))}
+ el.style.transform=red?'':`scale(${(1-q*.07).toFixed(4)})`;el.querySelector('.swc').style.setProperty('--dim',(q*.28).toFixed(3))})};
+addEventListener('scroll',()=>{if(!tk)tk=requestAnimationFrame(up)},{passive:true});addEventListener('resize',up);up();
+/* povratak sa stranice proizvoda: skroluj na taj proizvod */
+if(location.hash.startsWith('#p-')){const el=document.getElementById(location.hash.slice(1));if(el){const go=()=>{const y=el.getBoundingClientRect().top+scrollY-(innerWidth<=860?96:110);scrollTo({top:y,behavior:'instant'});up()};go();requestAnimationFrame(go);setTimeout(go,300)}}})();
+document.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const w=document.querySelector('.steps');if(!w)return;const b=w.getBoundingClientRect(),m=160,on=e.clientX>b.left-m&&e.clientX<b.right+m&&e.clientY>b.top-m&&e.clientY<b.bottom+m;w.classList.toggle('lit',on);if(!on)return;const xp=((e.clientX-b.left)/b.width).toFixed(2);w.querySelectorAll('.st').forEach(c=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',(e.clientX-r.left)+'px');c.style.setProperty('--y',(e.clientY-r.top)+'px');c.style.setProperty('--xp',xp)})});
+/* svjetlo koje prati miš po karticama proizvoda */
+document.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const c=e.target.closest&&e.target.closest('.pc');if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty('--x',(e.clientX-r.left)+'px');c.style.setProperty('--y',(e.clientY-r.top)+'px');c.style.setProperty('--xp',((e.clientX-r.left)/r.width).toFixed(2))});
+
+/* novosti */
+$('#nw').innerHTML=N.map((n,i)=>`<article class="nc"><div class="ni">${n.img?`<img src="${n.img}" alt="" loading="lazy" draggable="false" referrerpolicy="no-referrer">`:''}${n.cr?`<small class="cr">${n.cr}</small>`:''}${n.vid?'<span class="pl" aria-hidden="true"></span>':''}</div><h3>${n.h}</h3><p>${n.p}</p>${n.ext?`<a class="more" href="${n.l}" target="_blank" rel="noopener">${n.vid?'Pogledaj video':'Pročitaj više'} <span>→</span></a>`:`<button type="button" class="more" data-n="${i}">Pročitaj više <span>→</span></button>`}</article>`).join('');
+const nw=$('#nw'),np=$('#np'),nn=$('#nn');
+const step=()=>nw.querySelector('.nc').offsetWidth+18;
+const upd=()=>{np.disabled=nw.scrollLeft<4;nn.disabled=nw.scrollLeft+nw.clientWidth>=nw.scrollWidth-4};
+nw.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+np.onclick=()=>nw.scrollBy({left:-step()});nn.onclick=()=>nw.scrollBy({left:step()});
+let dx=null,sl=0,moved=false;nw.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.target.closest('.more'))return;dx=e.clientX;sl=nw.scrollLeft;moved=false;nw.classList.add('drag')});
+addEventListener('pointermove',e=>{if(dx===null)return;if(Math.abs(e.clientX-dx)>4)moved=true;nw.scrollLeft=sl-(e.clientX-dx)});
+addEventListener('pointerup',()=>{if(dx===null)return;dx=null;nw.classList.remove('drag')});
+const mod=$('#mod');let lastBtn=null;
+const openN=(i,btn)=>{const n=N[i];$('#mi').innerHTML=n.img?`<img src="${n.img}" alt="">`:'';$('#mh').textContent=n.h;$('#mt').innerHTML=(n.t||[n.p]).map(x=>`<p>${x}</p>`).join('')+(n.l?`<a class="btn o" style="margin-top:14px" href="${n.l}" target="_blank" rel="noopener">${n.lt||'Izvor'} <span>→</span></a>`:'');mod.classList.add('on');lastBtn=btn;$('#mx').focus();document.body.style.overflow='hidden'};
+const closeN=()=>{mod.classList.remove('on');document.body.style.overflow='';lastBtn&&lastBtn.focus()};
+nw.addEventListener('click',e=>{const b=e.target.closest('button.more');if(b)openN(+b.dataset.n,b)});
+$('#mx').onclick=closeN;mod.addEventListener('click',e=>{if(e.target===mod)closeN()});addEventListener('keydown',e=>{if(e.key==='Escape'&&mod.classList.contains('on'))closeN()});
+
+/* traka prodajnih mjesta */
+const M=[['Prijedor','Bio Corner'],['Banja Luka','Nomad Coffee & Shop'],['Banja Luka','Biljna apoteka'],['Potkozarska kuća',''],['Bijeljina',''],['Ključ',''],['Sanski Most',''],['Sarajevo',''],['Tuzla',''],['Trebinje','']];
+const grp=k=>`<div class="mg"${k?' aria-hidden="true"':''}>${M.map(m=>`<div class="mi">${m[0]}${m[1]?`<i>${m[1]}</i>`:''}</div>`).join('')}</div>`;
+$('#mq').innerHTML=grp(0)+grp(1);
+const g0=$('#mq .mg'),setD=()=>$('#mq').style.setProperty('--dur',g0.getBoundingClientRect().width/20+'s');
+new ResizeObserver(setD).observe(g0);setD();
+$$('#mq .mg').forEach(g=>g.style.animationDuration='var(--dur)');
+
+/* pitanja */
+$('#faq').innerHTML=F.map((f,i)=>`<div class="q${i?'':' on'}"><button type="button" aria-expanded="${!i}">${f[0]}<i>+</i></button><div class="a"><div><p>${f[1]}</p>${f[2]||''}</div></div></div>`).join('');
+$('#faq').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const q=b.parentElement,on=!q.classList.contains('on');q.classList.toggle('on',on);b.setAttribute('aria-expanded',on)});
+
+/* naslov riječ po riječ */
+const h=$('#h1');h.innerHTML=h.innerHTML.split(/\s+(?![^<]*>)/).map((w,i)=>`<span class="w" style="transition-delay:${i*.08}s">${w}</span>`).join(' ');
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){$('.intro').classList.add('go');o.disconnect()}},{threshold:.3}).observe(h);
+
+/* nav i parallax */
+const nav=$('#nav'),shot=$('#shot');
+const onS=()=>{nav.classList.toggle('s',scrollY>innerHeight*.75);if(!red&&scrollY<innerHeight*1.2)shot.style.setProperty('--py',(scrollY*.25)+'px')};
+addEventListener('scroll',onS,{passive:true});onS();
+
+/* pojavljivanje */
+const els=$$('.rv');
+if('IntersectionObserver' in window&&!red){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.remove('pre');io.unobserve(x.target)}}),{threshold:.1});
+ els.forEach((el,i)=>{if(el.getBoundingClientRect().top>innerHeight*.95){el.classList.add('pre');el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)}});setTimeout(()=>els.forEach(el=>el.classList.remove('pre')),10000)}
+}
+</script>
+<style>
+.top{position:fixed;right:clamp(16px,2.5vw,32px);bottom:clamp(16px,2.5vw,32px);z-index:60;width:62px;height:62px;border:0;border-radius:50%;background:var(--ac);color:#fff;cursor:pointer;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(90,60,140,.65);opacity:0;transform:translateY(20px) scale(.8);pointer-events:none;transition:opacity .35s,transform .35s cubic-bezier(.2,.7,.2,1),background .25s}
+.top.on{opacity:1;transform:none;pointer-events:auto}
+.top:hover{background:#674a93;transform:translateY(-4px)}
+.top svg.ar2{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s}
+.top:hover svg.ar2{transform:translateY(-3px)}
+.top svg.rg{position:absolute;inset:-5px;width:72px;height:72px;transform:rotate(-90deg)}
+.top svg.rg circle{fill:none;stroke-width:3}
+.top svg.rg .bgc{stroke:rgba(123,94,167,.18)}.top svg.rg .fg{stroke:var(--ac);stroke-linecap:round;stroke-dasharray:213.6;stroke-dashoffset:213.6}
+.top .tl{position:absolute;right:76px;white-space:nowrap;background:var(--ink);color:#fff;font-size:14px;font-weight:600;padding:8px 14px;border-radius:30px;opacity:0;transform:translateX(8px);transition:.25s;pointer-events:none}
+.top:hover .tl{opacity:1;transform:none}
+@media(max-width:700px){.top{width:54px;height:54px}.top svg.rg{width:64px;height:64px}.top .tl{display:none}}
+</style>
+<button class="top" id="top2" aria-label="Nazad na vrh"><svg class="rg" viewBox="0 0 72 72"><circle class="bgc" cx="36" cy="36" r="34"/><circle class="fg" id="tpr" cx="36" cy="36" r="34"/></svg><svg class="ar2" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg><span class="tl">Nazad na vrh</span></button>
+<script>
+(()=>{const b=document.getElementById('top2'),r=document.getElementById('tpr');
+const u=()=>{const m=document.documentElement.scrollHeight-innerHeight,p=m>0?scrollY/m:0;b.classList.toggle('on',scrollY>innerHeight*.6);r.style.strokeDashoffset=(213.6*(1-p)).toFixed(1)};
+addEventListener('scroll',u,{passive:true});u();
+b.onclick=()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})})();
+</script>
+<script>
+/* GLOBUS: okreće se, približi Prijedoru, pa pokaže Sekinu ulicu */
+(()=>{const L=",,,,140101030h0e,0Y0h010r0204,0U0i010y0o050I04,0O03050c020z0k060Q05,0E020e010407050y0n020U03,0G070303010101090d0r0P060g0g0g04,0C030g0202010k0p0N030i0h,0B0a01020203010301090e0m0O030802060w0703,00010e010l02020904010102020d0a0m0x010g020803010C010d,0b0f05060101030a020504040107090k0s0a0n03010W01010504,0002070z02010103030201040203030101040a0g0t0g0401030f0115,0006040T0607060d0w0i020j0117,0203030U0407020107090b060h070206041t,0c0M03010101060508080d030h08011E,0a0M0601030303010c050w08021E,0a0L0b060f020w09021q0308,0c060101070u0b0602020K08041k01020402,0f030d0r0a0b0B020a03051e0b03,0d020h0u070a0B0306020102041e0c04,0b010l0w020f0w020103060101010201011e0d03,0v01020v020g0v020103031r0a02,0z0v010g0v010204011s01010801,0z0J02010y01031t0101,0B0E04040w1w,0B0E07010x1v,0B0H0D0l02020107030V,0B0C01020F0a01090706020V0303,0B0A0F08050302070805030R0503,0B0A0F080702020701040206030P0601,0B0y0H06060103010203020f020J01040802,0C0v0J060e02020f030H04030701,0D0u0K0402060c0-03020503,0D0u0L0b0h0U04020205,0F0r0L0c0h0U0703,0G0o0M0g0402070W0601,0H01010l0L0j0114,0J0c020105010L0D020L,0I0101090a010J0G020K,0J0101080a020H0x0109050G,0J0102070T0y01090202070y,0N060S0z020e060w0201,0O050c020E0A010e060e010e,0O06040206020D0A020c090a04090201,0O06020409030z0A030a0b070708,0Q090M0B02090c0608080902,0V070J0C01070e050b070801,0X050I0E01040h040b080702,0-020J0F0k030d07,0_0106040A0D03020g030g0309010101,0_0205090v0I0h020h01,1102010d0u0G0i0101010c010f02,140d0v0F0k010d010f01,140h0s07030t0w0102020802,140i0E0q0w0201020703,140i0E0p0y040505,130k0D0n0B03040601010401,120n0B0m0D0204050902,120o0A0l0E030305010207020102,120t0w0k0F030501030207070501,120u0w0i0H020l050301,120v0v0i0J040h06,130u0w0h0M030f040102,140s0x0i1702,140r0y0i,150p0z0i0Y040302,150p0y0j05020O0101050302,160o0y0j03040N080303,180m0y0i03040N0b0103,190l0y0g05040M0h,190k0A0e06030L0k,190k0A0f05030J0n,190i0D0e05030I0p,190g0F0d06020J0q,190f0G0c0S0q,190f0G0c0S0q,180f0I0a0T0q,180e0K080V0p,180d0L070W08040d,180d0L060X05080b,180a2208,170b2307,170a25050h03,17082t02,17062c020g01,17062c020f02,17062r03,16052s03,1606,1605,1604,1604,1704,1804,,,,,,,1d02,1b031c050j0108040106030a0203,1b02180h070K",A='0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_';
+const box=document.getElementById('gmap'),cv=document.getElementById('glb'),g=cv.getContext('2d'),tag=document.getElementById('gtag');
+const P=[],D=Math.PI/180;L.split(',').forEach((r,y)=>{let x=0,v=0;for(let i=0;i<r.length;i+=2){const n=A.indexOf(r[i])*64+A.indexOf(r[i+1]);if(v)for(let k=0;k<n;k++)P.push([(90-(y+.5)*1.5)*D,(-180+(x+k+.5)*1.5)*D]);x+=n;v^=1}});
+const PR=[44.98,16.71],C=[[44.77,17.19],[44.76,19.21],[44.53,16.78],[43.86,18.41],[44.54,18.67],[42.71,18.34],[44.77,16.67]];
+let W,H,dpr,lon0=-40,lat0=20,zoom=1,t0=null,phase=0,drag=null,arcs=[],last=0,run=false,started=false;
+const size=()=>{dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr};
+const pj=(la,lo,R,cx,cy)=>{const cl=Math.cos(la),dl=lo-lon0*D,s0=Math.sin(lat0*D),c0=Math.cos(lat0*D);return[cx+R*cl*Math.sin(dl),cy-R*(c0*Math.sin(la)-s0*cl*Math.cos(dl)),s0*Math.sin(la)+c0*cl*Math.cos(dl)]};
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+function draw(now){if(!run)return;const dt=Math.min(.05,(now-(last||now))/1000);last=now;
+ if(!drag){if(phase===0)lon0+=dt*12;else if(phase===1){const k=Math.min(1,(now-t0)/3200),e=ease(k);lon0=s.lo+(PR[1]-s.lo)*e;lat0=s.la+(PR[0]-s.la)*e;zoom=1+e*1.8;if(k>=1){phase=2;t0=now}}
+ else if(phase===2&&now-t0>1600){phase=3;box.classList.add('st')}}
+ g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);const R=Math.min(W,H)*.4*zoom,cx=W/2,cy=H/2+(phase?R*0:0);
+ const gr=g.createRadialGradient(cx,cy,R*.96,cx,cy,R*1.12);gr.addColorStop(0,'rgba(123,94,167,.18)');gr.addColorStop(1,'rgba(123,94,167,0)');g.fillStyle=gr;g.beginPath();g.arc(cx,cy,R*1.12,0,7);g.fill();
+ g.fillStyle='#fdfbff';g.beginPath();g.arc(cx,cy,R,0,7);g.fill();g.strokeStyle='rgba(123,94,167,.25)';g.lineWidth=1;g.stroke();
+ const ds=Math.max(.9,R*.0085);g.fillStyle='#7b5ea7';
+ for(const p of P){const q=pj(p[0],p[1],R,cx,cy);if(q[2]<.04||q[0]<-4||q[0]>W+4||q[1]<-4||q[1]>H+4)continue;g.globalAlpha=.3+.7*Math.pow(q[2],.6);g.beginPath();g.arc(q[0],q[1],ds*Math.max(.55,q[2]),0,6.29);g.fill()}
+ g.globalAlpha=1;
+
+ const q=pj(PR[0]*D,PR[1]*D,R,cx,cy);
+ if(q[2]>.1){const pu=(now/1000)%1.6/1.6;g.strokeStyle=`rgba(123,94,167,${1-pu})`;g.lineWidth=2;g.beginPath();g.arc(q[0],q[1],6+pu*22,0,7);g.stroke();g.fillStyle='#7b5ea7';g.beginPath();g.arc(q[0],q[1],6,0,7);g.fill();g.strokeStyle='#fff';g.lineWidth=2.5;g.stroke();
+  tag.style.opacity=phase===3?0:1;tag.style.transform=`translate(${q[0]+14}px,${q[1]-34}px)`}else tag.style.opacity=0;
+ requestAnimationFrame(draw)}
+let s={};const go=()=>{if(started)return;started=true;setTimeout(()=>{s={lo:lon0,la:lat0};t0=performance.now();phase=1},900)};
+const reset=()=>{box.classList.remove('st');phase=0;zoom=1;lon0=PR[1]-110;lat0=20;arcs=[];started=false;setTimeout(go,300)};
+document.getElementById('grep').onclick=reset;
+cv.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,lo:lon0,la:lat0};cv.classList.add('dr');cv.setPointerCapture(e.pointerId)});
+cv.addEventListener('pointermove',e=>{if(!drag)return;const R=Math.min(W,H)*.4*zoom;lon0=drag.lo-(e.clientX-drag.x)/R/D;lat0=Math.max(-60,Math.min(70,drag.la+(e.clientY-drag.y)/R/D))});
+const up=()=>{if(!drag)return;drag=null;cv.classList.remove('dr');if(phase===1)phase=2,t0=performance.now()};cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+size();addEventListener('resize',size);
+new IntersectionObserver(es=>es.forEach(e=>{run=e.isIntersecting;if(run){last=0;requestAnimationFrame(draw);go()}}),{threshold:.35}).observe(box);
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){phase=3;box.classList.add('st')}
+})();
+</script>
+<script>
+/* TUBELIGHT MENI: svjetlo klizi na dio stranice u kojem si */
+(()=>{const t=document.getElementById('tube'),lamp=document.getElementById('lamp'),L=[...t.querySelectorAll('a')];let cur=null;
+const put=a=>{if(cur===a)return;cur=a;L.forEach(x=>x.classList.toggle('on',x===a));if(!a){lamp.style.opacity=0;return}lamp.style.opacity=1;lamp.style.left=a.offsetLeft+'px';lamp.style.width=a.offsetWidth+'px'};
+const S=L.map(a=>document.getElementById(a.dataset.s));
+const chk=()=>{const y=innerHeight*.4;let hit=null;S.forEach((s,i)=>{if(!s)return;const r=s.getBoundingClientRect();if(r.top<=y&&r.bottom>y)hit=L[i]});if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)hit=L[L.length-1];put(hit)};
+L.forEach(a=>a.addEventListener('click',()=>{put(a)}));addEventListener('scroll',chk,{passive:true});addEventListener('resize',()=>{const a=cur;cur=null;put(a)});chk()})();
+</script>
+<script>
+/* HAMBURGER MENI (telefon) */
+(()=>{const b=document.getElementById('bur'),m=document.getElementById('mm');
+const set=o=>{m.classList.toggle('on',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Zatvori meni':'Otvori meni');m.setAttribute('aria-hidden',!o);document.body.classList.toggle('lock',o);document.getElementById('nav').classList.toggle('mo',o)};
+b.onclick=()=>set(!m.classList.contains('on'));m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>set(false)));
+addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});addEventListener('resize',()=>{if(innerWidth>860)set(false)})})();
+</script>
+<script>document.querySelectorAll(".yr").forEach(e=>e.textContent=new Date().getFullYear())</script>
+<script>
+/* VIBER: na telefonu radi viber://add (broj bez +), na računaru viber://chat (sa +) */
+(()=>{const m=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const u=m?'viber://add?number=38765430515':'viber://chat?number=%2B38765430515';
+const fix=()=>document.querySelectorAll('a[href^="viber://"]').forEach(a=>a.href=u);fix();setTimeout(fix,500)})();
+</script>
+</body>
+</html>

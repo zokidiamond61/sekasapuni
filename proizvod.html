@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SEKA · Proizvod</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<meta name="description" content="SEKA ručno rađeni prirodni sapuni iz Prijedora: sastojci, opis i čuvanje.">
+<meta property="og:title" content="SEKA · Domaći sapuni iz Prijedora">
+<meta property="og:image" content="https://sekasapuni.com/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ece3d0;--bg2:#f6f2fb;--card:#f8f4ea;--ink:#211c27;--mu:#6c6475;--ln:rgba(95,70,130,.14);--ac:#7b5ea7;--lv:#e9e0f5}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg2);color:var(--ink);font:17px/1.65 'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}em{font:italic 400 1.08em 'Instrument Serif',Georgia,serif;color:var(--ac)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,18px)}
+header{position:sticky;top:0;z-index:20;background:rgba(233,224,245,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--ln)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:86px}
+header img{height:66px;display:block}
+.back{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border-radius:999px;background:#fff;border:1px solid var(--ln);text-decoration:none;font-weight:600;font-size:15px;transition:transform .25s}.back:hover{transform:translateX(-3px)}
+main{padding:clamp(30px,5vw,70px) 0 clamp(60px,8vw,110px)}
+.pg{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,5vw,70px);align-items:start}
+.im{position:sticky;top:110px;aspect-ratio:1;border-radius:28px;overflow:hidden;background:var(--tint);box-shadow:0 30px 60px -40px rgba(60,40,90,.6);animation:zi 1.1s cubic-bezier(.2,.7,.2,1) both}
+.im img{width:100%;height:100%;object-fit:cover;display:block}
+.im .ph{height:100%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.55),transparent 60%),var(--tint)}
+.im .ph b{font:italic 400 clamp(160px,22vw,340px)/1 'Instrument Serif',Georgia,serif;color:rgba(255,255,255,.75)}
+.im .ph small{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.14);padding:6px 14px;border-radius:30px}
+@keyframes zi{from{opacity:0;transform:scale(.9)}}
+.tx>*{animation:fu .9s cubic-bezier(.2,.7,.2,1) both}.tx>*:nth-child(2){animation-delay:.08s}.tx>*:nth-child(3){animation-delay:.16s}.tx>*:nth-child(4){animation-delay:.24s}.tx>*:nth-child(5){animation-delay:.32s}.tx>*:nth-child(6){animation-delay:.4s}.tx>*:nth-child(n+7){animation-delay:.46s}
+@keyframes fu{from{opacity:0;transform:translateY(20px)}}
+.chip{display:inline-block;padding:7px 16px;border-radius:30px;background:#fff;border:1px solid var(--ln);font-size:13px;font-weight:600;letter-spacing:.06em}
+h1{margin:18px 0 0;font-size:clamp(56px,7vw,110px);line-height:.92;letter-spacing:-.045em;font-weight:600}
+.k{display:block;margin-top:10px;font:italic 400 clamp(28px,3vw,42px)/1.1 'Instrument Serif',Georgia,serif;color:var(--ac)}
+.bl{margin-top:34px;padding-top:26px;border-top:1px solid var(--ln)}
+.bl h2{margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--mu)}
+.bl p{margin:0;color:#4a4352}
+.bl p+p{margin-top:12px}.bl.lead{border-top:0;padding-top:0;margin-top:26px}.bl.lead p{font-size:18px;color:#3d3645}.bl.lead p:first-child{font-size:20px;color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.facts div{padding:16px;border-radius:18px;background:#fff;border:1px solid var(--ln);font-size:14px;line-height:1.5;color:#4a4352}.facts svg{display:block;width:22px;height:22px;margin-bottom:8px;stroke:var(--ac);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.facts small{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin-bottom:4px}
+@media(max-width:600px){.facts{grid-template-columns:1fr}}
+.warn{display:flex;align-items:center;gap:10px;margin:22px 0 0;padding:12px 16px;border-radius:14px;background:#fff4ec;border:1px solid #f1d5c0;font-size:14px;color:#7a4b2a}.warn svg{flex:none;width:20px;height:20px;stroke:#c9773f;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.bl p.soon{color:var(--mu);font-style:italic}
+.ing{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.ing li{padding:9px 16px;border-radius:14px;background:#fff;border:1px solid var(--ln);font-size:15px;font-weight:500}
+.ct{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.cb{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 24px;border-radius:999px;background:#fff;text-decoration:none;font-weight:600;font-size:16px;box-shadow:0 10px 24px -14px rgba(60,40,90,.45);transition:transform .25s}.cb:hover{transform:translateY(-3px)}
+.cb svg{width:24px;height:24px}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:clamp(50px,7vw,90px)}
+.pn a{display:flex;flex-direction:column;gap:4px;padding:22px 26px;border-radius:22px;background:var(--card);border:1px solid var(--ln);text-decoration:none;transition:border-color .3s,transform .3s}.pn a:hover{border-color:rgba(123,94,167,.45);transform:translateY(-3px)}
+.pn small{font-size:13px;color:var(--mu);font-weight:600}.pn b{font-size:24px;letter-spacing:-.02em}.pn .nx{text-align:right}
+footer{padding:30px 0;text-align:center;font-size:14px;color:var(--mu)}
+@media(max-width:860px){header .wrap{height:76px}header img{height:54px}.pg{grid-template-columns:1fr}.im{position:relative;top:0}.pn b{font-size:19px}.pn a{padding:16px 18px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="index.html" aria-label="SEKA, početna"><img src="logo.png" alt="SEKA homemade soap"></a><a class="back" id="back" href="index.html#proizvodi">← Svi proizvodi</a></div></header>
+<main><div class="wrap" id="app"></div></main>
+<footer>© SEKA <span class="yr">2026</span>. Sva prava zadržana · Dizajn i izrada: <a href="https://zoricakolundzija.com">Zorica Kolundžija</a></footer>
+<script>
+const P=[
+ {n:'Marta',k:'Lavanda',c:'sapun',t:'Kozje mlijeko',d:'Biljna ulja, kozje mlijeko, eterično ulje lavande i suha lavanda.',img:''},
+ {n:'Viktor',k:'Kopriva i ružmarin',c:'sapun',t:'Kozje mlijeko',d:'Biljna ulja, kozje mlijeko, eterično ulje ružmarina, suha kopriva i ružmarin.',img:''},
+ {n:'Emina',k:'Bademovo ulje',c:'sapun',t:'Kozje mlijeko',d:'Biljna ulja, kozje mlijeko i bademovo ulje.',img:''},
+ {n:'Jakša',k:'Aktivni ugalj',c:'sapun',t:'Kozje mlijeko',d:'Biljna ulja, kozje mlijeko i aktivni ugalj.',img:''},
+ {n:'Kira',k:'Narandža i leće',c:'veg',t:'Veganski',d:'Biljna ulja, eterično ulje narandže i crveno leće.',img:''},
+ {n:'Luna',k:'Ružino drvo',c:'veg',t:'Veganski',d:'Biljna ulja, eterično ulje ružinog drveta i suhi hibiskus.',img:''},
+ {n:'Filip',k:'Kukuruzno brašno i menta',c:'piling',t:'Piling',d:'Biljna ulja, kukuruzno brašno i eterično ulje mente.',img:''},
+ {n:'Oliver',k:'Kafa i menta',c:'piling',t:'Piling',d:'Biljna ulja, kafa i eterično ulje mente.',img:''},
+ {n:'Miriam',k:'Mandarina i ovas',c:'piling',t:'Piling',d:'Biljna ulja, eterično ulje mandarine i ovsene pahuljice.',img:''},
+ {n:'Deo stik unisex',k:'Lavanda, narandža, palmarosa',c:'deo',t:'Deo stik',d:'Ši buter, rižino ulje i eterična ulja lavande, narandže i palmarose.',img:''},
+ {n:'Deo stik men',k:'Bergamot, sandal, cedar',c:'deo',t:'Deo stik',d:'Ši buter, rižino ulje i eterična ulja bergamota, sandala, cedra i lavande.',img:''},
+ {n:'Šumeće bombice',k:'Wellness pedikir',c:'well',t:'Za stopala',d:'Soda bikarbona, limunska kiselina, maslinovo ulje, eterična ulja i suho bilje.',img:''}
+];
+const T={'Marta':'#b9a3d9','Viktor':'#a9bf8e','Emina':'#e3c9a2','Jakša':'#4a4452','Kira':'#efae74','Luna':'#e6a2b6','Filip':'#e4c968','Oliver':'#9a6c50','Miriam':'#f0b064','Deo stik unisex':'#c4b0e2','Deo stik men':'#7b8794','Šumeće bombice':'#9fd0ca'};
+/* SLIKE PROIZVODA: dodaj ovdje ime proizvoda i naziv slike */
+const IMG={'Marta':'p-marta.jpg','Viktor':'p-viktor.jpg','Emina':'p-emina.jpg','Jakša':'p-jaksa.jpg','Kira':'p-kira.jpg','Luna':'p-luna.jpg','Filip':'p-filip.jpg','Oliver':'p-oliver.jpg','Miriam':'p-miriam.jpg','Deo stik unisex':'p-deo-stik.jpg','Deo stik men':'p-deo-stik-muski.jpg','Šumeće bombice':'p-bombice.jpg'};
+/* TEKSTOVI PROIZVODA. Polja (sva nisu obavezna):
+   s = kratka rečenica ispod imena, o = opis (pasusi odvojeni sa |), i = istaknuti sastojci (odvojeni zarezom),
+   p = kome se preporučuje, iz = izrada, b = bez čega je, m = neto masa, c = čuvanje, u = kako koristiti */
+const X={
+ "Marta":{"s": "Miris spokoja i nježnosti.", "o": "Inspirisana mirisnim poljima lavande, Marta u sebi objedinjuje bogatstvo biljnih ulja, kremastu punoću kozjeg mlijeka i prepoznatljiv, umirujući miris eteričnog ulja lavande.|Kozje mlijeko doprinosi bogatoj, kremastoj pjeni, dok cvjetovi suhe lavande daju sapunu autentičan, rustičan izgled. Nježne cvjetne i biljne note lavande pretvaraju svakodnevno pranje u mali ritual opuštanja i uživanja.", "i": "Biljna ulja, Kozje mlijeko, Eterično ulje lavande, Suha lavanda, Ružmarin", "p": "Normalnoj i mješovitoj koži, kao i ljubiteljima cvjetnih i biljnih mirisa.", "iz": "Ručno izrađen tradicionalnim hladnim postupkom, u malim serijama.", "b": "Bez sulfata, sintetičkih boja i sintetičkih mirisa.", "m": "cca 100 g", "c": "Sapun između korištenja odlagati na rešetkastu posudicu koja omogućava oticanje vode i sušenje sapuna, čime se produžava njegov vijek trajanja."},
+ "Viktor":{"s": "Snaga bilja i karakter Mediterana.", "o": "Viktor je sapun izraženog biljnog karaktera, u kojem se susreću hranljiva biljna ulja, kozje mlijeko, kopriva i aromatični ružmarin.|Svjež, intenzivan i blago drvenast miris eteričnog ulja ružmarina pruža osjećaj čistoće i svježine, dok kozje mlijeko doprinosi kremastoj i bogatoj pjeni. Suha kopriva i ružmarin daju mu autentičnu teksturu i izgled koji podsjeća na nekadašnje zanatske sapune.|Njegova upečatljiva biljna aroma čini ga podjednako privlačnim i muškarcima i ženama.", "i": "Biljna ulja, Kozje mlijeko, Eterično ulje ružmarina, Suha kopriva, Suhi ružmarin", "p": "Normalnoj, mješovitoj i masnijoj koži tijela.", "iz": "Ručno izrađen tradicionalnim hladnim postupkom, u malim serijama.", "b": "Bez sulfata, sintetičkih boja i sintetičkih mirisa.", "m": "cca 100 g", "c": "Sapun između korištenja odlagati na rešetkastu posudicu koja omogućava oticanje vode i sušenje sapuna, čime se produžava njegov vijek trajanja."},
+ "Šumeće bombice":{"t":"Wellness pedikir","s": "Mali ritual za umorna stopala.", "o": "Nakon dugog dana, stopala zaslužuju poseban trenutak pažnje i njege.|SEKA wellness šumeće bombice osmišljene su da jednostavnu kupku za stopala pretvore u prijatan spa ritual, bilo u udobnosti vlastitog doma ili u okviru profesionalnog pedikir tretmana.|U dodiru s toplom vodom, bombice se postepeno rastvaraju, oslobađajući mnoštvo sitnih mjehurića, aromatične note eteričnih ulja i čestice suhog bilja koje kupki daju poseban botanički karakter.|Šumeći efekat upotpunjuje osjećaj svježine, opuštanja i lakoće, dok topla aromatična kupka doprinosi omekšavanju kože stopala i predstavlja odličnu pripremu za dalju pedikir njegu.", "i": "Soda bikarbona, Limunska kiselina, Maslinovo ulje, Eterična ulja, Suho bilje", "na": "Kućna njega stopala, profesionalni pedikir i wellness tretmani.", "iz": "Ručno izrađene u malim serijama.", "b": "Bez sulfata, sintetičkih boja i sintetičkih mirisa.", "m": "cca 16 g po bombici", "u": "Jednu šumeću bombicu staviti u posudu s toplom vodom i uživati u kupki za stopala 10–15 minuta. Nakon kupke stopala isprati i posušiti.", "c": "Čuvati na suvom mjestu, u dobro zatvorenoj ambalaži, zaštićeno od vlage i direktne sunčeve svjetlosti.", "w": "Ne koristiti na oštećenoj ili nadraženoj koži."},
+ "Filip":{"s": "Dodir svježine i obnovljene energije.", "o": "Veganski piling sapun koji spaja jednostavnost tradicionalnih sastojaka sa intenzivnom svježinom paprene metvice.|Sitne čestice kukuruznog brašna pružaju mehanički piling, pomažući u uklanjanju odumrlih ćelija sa površine kože i ostavljajući je glatkom i prijatnom na dodir.|Eterično ulje paprene metvice donosi svjež, prodoran miris i karakterističan osjećaj hlađenja, pretvarajući tuširanje u osvježavajući ritual koji razbuđuje čula.|Posebno je prijatan nakon fizičke aktivnosti ili tokom toplih ljetnih dana.", "i": "Biljna ulja, Kukuruzno brašno, Eterično ulje paprene metvice", "p": "Normalnoj i masnijoj koži tijela, kao i njezi grubljih dijelova kože, poput laktova i stopala.", "iz": "Veganski proizvod. Ručno izrađen tradicionalnim hladnim postupkom, u malim serijama.", "b": "Bez sulfata, sintetičkih boja i sintetičkih mirisa.", "m": "cca 100 g", "c": "Sapun između korištenja odlagati na rešetkastu posudicu koja omogućava oticanje vode i sušenje sapuna, čime se produžava njegov vijek trajanja."},
+ "Jakša":{"s": "Pročišćena jednostavnost.", "o": "Duboka crna boja, minimalistički izgled i odsustvo dodatih mirisa daju Jakši poseban, upečatljiv karakter.|Aktivni ugalj, prepoznatljiv po svojoj sposobnosti adsorpcije, upotpunjuje formulaciju namijenjenu čišćenju kože i uklanjanju viška masnoće i površinskih nečistoća. U kombinaciji sa biljnim uljima i kozjim mlijekom nastaje sapun bogate, kremaste pjene.|Jakša je idealan izbor za ljubitelje jednostavne njege, bez intenzivnih mirisa, ali sa izraženim karakterom.", "i": "Biljna ulja, Kozje mlijeko, Aktivni ugalj", "p": "Normalnoj, mješovitoj i masnijoj koži, kao i osobama koje preferiraju proizvode bez dodatih mirisa.", "iz": "Ručno izrađen tradicionalnim hladnim postupkom, u malim serijama.", "b": "Bez sulfata, sintetičkih boja i sintetičkih mirisa. Bez dodatih mirisnih sastojaka.", "m": "cca 100 g", "c": "Sapun između korištenja odlagati na rešetkastu posudicu koja omogućava oticanje vode i sušenje sapuna, čime se produžava njegov vijek trajanja."},
+ "Oliver":{"s": "Ritual koji budi čula.", "o": "Neočekivani spoj kafe i svježine paprene metvice daje Oliveru jedinstven, energičan karakter.|Sitne čestice kafe pružaju blagi mehanički piling, pomažući u uklanjanju odumrlih ćelija sa površine kože, dok bogata kombinacija biljnih ulja stvara prijatnu pjenu.|Osvježavajuće note eteričnog ulja paprene metvice savršeno se nadovezuju na rustičan izgled kafe, stvarajući poseban doživljaj svakodnevne njege.|Oliver je stvoren za jutarnje rituale, trenutke razbuđivanja i sve one koji uživaju u osjećaju svježe, glatke kože.", "i": "Biljna ulja, Kafa, Eterično ulje paprene metvice", "p": "Normalnoj i mješovitoj koži tijela kojoj je potreban povremeni blagi piling.", "iz": "Veganski proizvod. Ručno izrađen tradicionalnim hladnim postupkom, u malim serijama.", "b": "Bez sulfata, sintetičkih boja i sintetičkih mirisa.", "m": "cca 100 g", "c": "Sapun između korištenja odlagati na rešetkastu posudicu koja omogućava oticanje vode i sušenje sapuna, čime se produžava njegov vijek trajanja."},
+ "Miriam":{"s": "Toplina, nježnost i vedrina.", "o": "Miriam je spoj toplih citrusnih nota mandarine i rustične jednostavnosti ovsenih pahuljica.|Ovsene pahuljice daju sapunu posebnu teksturu i pružaju mehanički piling, pomažući koži da se oslobodi površinskih odumrlih ćelija. Biljna ulja stvaraju prijatnu pjenu koja upotpunjuje ritual njege.|Sladak, topao i vedar miris eteričnog ulja mandarine unosi dašak radosti u svakodnevicu, podsjećajući na male trenutke zadovoljstva koje često zaboravljamo da priuštimo sebi.", "i": "Biljna ulja, Eterično ulje mandarine, Ovsene pahuljice", "p": "Normalnoj koži tijela i ljubiteljima njege sa piling efektom i toplim citrusnim mirisima.", "iz": "Veganski proizvod. Ručno izrađen tradicionalnim hladnim postupkom, u malim serijama.", "b": "Bez sulfata, sintetičkih boja i sintetičkih mirisa.", "m": "cca 100 g", "c": "Sapun između korištenja odlagati na rešetkastu posudicu koja omogućava oticanje vode i sušenje sapuna, čime se produžava njegov vijek trajanja."},
+ "Luna":{"s": "Diskretna elegancija u svakom dodiru.", "o": "Luna je sapun sofisticiranog karaktera, u kojem se susreću nježne cvjetne note, toplina drveta i botanička ljepota hibiskusa.|Eterično ulje ružinog drveta oplemenjuje ga suptilnim, blago slatkastim i cvjetno-drvenastim mirisom koji osvaja svojom nenametljivošću. Suhi hibiskus daje mu autentičan botanički izgled, dok pažljivo odabrana biljna ulja stvaraju bogatu i prijatnu pjenu.|Luna je poziv da usporite i svakodnevnu njegu pretvorite u trenutak ličnog luksuza.", "i": "Biljna ulja, Eterično ulje ružinog drveta, Suhi hibiskus", "p": "Normalnoj i mješovitoj koži, kao i ljubiteljima suptilnih cvjetno-drvenastih mirisa.", "iz": "Veganski proizvod. Ručno izrađen tradicionalnim hladnim postupkom, u malim serijama.", "b": "Bez sulfata, sintetičkih boja i sintetičkih mirisa.", "m": "cca 100 g", "c": "Sapun između korištenja odlagati na rešetkastu posudicu koja omogućava oticanje vode i sušenje sapuna, čime se produžava njegov vijek trajanja."},
+ "Kira":{"s": "Sunce utkano u sapun.", "o": "Topla, vedra i puna života, Kira donosi miris sunčanih dana u svakodnevne rituale njege.|Eterično ulje slatke narandže pruža prepoznatljive, sočne citrusne note koje bude čula i stvaraju osjećaj svježine. Crvena leća daje sapunu nesvakidašnju teksturu i poseban zanatski karakter, dok kombinacija biljnih ulja stvara bogatu pjenu.|Jednostavni sastojci, skladan miris i autentičan izgled čine Kiru malim izvorom zadovoljstva kojem ćete se rado vraćati.", "i": "Biljna ulja, Eterično ulje slatke narandže, Crvena leća", "p": "Normalnoj i mješovitoj koži, kao i svim ljubiteljima vedrih citrusnih mirisa.", "iz": "Veganski proizvod. Ručno izrađen tradicionalnim hladnim postupkom, u malim serijama.", "b": "Bez sulfata, sintetičkih boja i sintetičkih mirisa.", "m": "cca 100 g", "c": "Sapun između korištenja odlagati na rešetkastu posudicu koja omogućava oticanje vode i sušenje sapuna, čime se produžava njegov vijek trajanja."},
+ "Deo stik unisex":{"s": "Narandža, lavanda i palmarosa – sklad svježine i nježnosti.", "o": "Pažljivo osmišljena kombinacija biljnih sastojaka i eteričnih ulja namijenjena svakodnevnoj njezi i osjećaju svježine.|Bogata tekstura ši putera, lagano ulje rižinih mekinja i pčelinji vosak čine osnovu ovog dezodoransa, omogućavajući prijatno nanošenje i njegu kože pazuha.|Vedre citrusne note narandže, aromatična lavanda i nježan, blago ružičast miris palmarose stvaraju uravnoteženu mirisnu kompoziciju koja odgovara i ženama i muškarcima.|Dezodorans je osmišljen da pomogne u neutralisanju neprijatnih mirisa, bez blokiranja prirodnog procesa znojenja.|Upakovan je u minimalističku, ekološki prihvatljivu kartonsku ambalažu sa push-up mehanizmom, koja predstavlja alternativu konvencionalnoj plastičnoj ambalaži.", "i": "Ši puter, Ulje rižinih mekinja, Pčelinji vosak, Eterično ulje narandže, Eterično ulje lavande, Eterično ulje palmarose", "mn": "Citrusne, cvjetne i biljne.", "na": "Svakodnevna njega kože pazuha, za žene i muškarce.", "iz": "Ručno izrađen u malim serijama.", "b": "Bez aluminijumskih soli, sintetičkih boja i sintetičkih mirisa.", "m": "35 ml", "ml": "Pakovanje", "u": "Blagim pritiskom na dno ambalaže potisnuti stik prema gore i nanijeti tanak sloj na čistu i suvu kožu pazuha.", "c": "Čuvati na suvom i hladnom mjestu, zaštićeno od direktne sunčeve svjetlosti i izvora toplote. Ne nanositi na oštećenu ili nadraženu kožu."},
+ "Deo stik men":{"s": "Drvenaste note bezvremenske elegancije.", "o": "Dezodorans izraženog karaktera, namijenjen muškarcima koji cijene jednostavnost, autentičnost i sofisticirane mirise.|Kombinacija ši putera, ulja rižinih mekinja i pčelinjeg voska pruža prijatnu teksturu i njegu kože pazuha, dok pažljivo odabrana eterična ulja stvaraju bogatu, višeslojnu mirisnu kompoziciju.|Svježe citrusne note bergamota otvaraju miris, aromatična lavanda daje mu sklad i karakter, dok duboke, tople note cedra i sandalovine stvaraju osjećaj nenametljive muževnosti i elegancije.|Dezodorans je osmišljen da pomogne u neutralisanju neprijatnih mirisa, bez blokiranja prirodnog procesa znojenja.|Minimalistička, ekološki prihvatljiva kartonska ambalaža sa push-up mehanizmom upotpunjuje filozofiju proizvoda u kojem se susreću funkcionalnost, jednostavnost i odgovorniji odnos prema okruženju.", "i": "Ši puter, Ulje rižinih mekinja, Pčelinji vosak, Eterično ulje cedra, Eterično ulje bergamota, Eterično ulje lavande, Eterično ulje sandalovine", "mn": "Drvenaste, citrusne i aromatične.", "na": "Svakodnevna njega kože pazuha, prvenstveno za muškarce.", "iz": "Ručno izrađen u malim serijama.", "b": "Bez aluminijumskih soli, sintetičkih boja i sintetičkih mirisa.", "m": "35 ml", "ml": "Pakovanje", "u": "Blagim pritiskom na dno ambalaže potisnuti stik prema gore i nanijeti tanak sloj na čistu i suvu kožu pazuha.", "c": "Čuvati na suvom i hladnom mjestu, zaštićeno od direktne sunčeve svjetlosti i izvora toplote. Ne nanositi na oštećenu ili nadraženu kožu."},
+ 'Emina':{
+  s:'Ljepota je u jednostavnosti.',
+  o:'Emina je oličenje jednostavne, nenametljive njege. Bez dodatih mirisnih sastojaka, oslanja se na pažljivo odabranu kombinaciju biljnih ulja, kozjeg mlijeka i dragocjenog bademovog ulja.|Bademovo ulje, poznato po svojim emolijentnim osobinama, upotpunjuje bogatu formulaciju sapuna, dok kozje mlijeko doprinosi njegovoj kremastoj pjeni.|Neutralnog mirisa i nenametljivog karaktera, Emina je stvorena za one koji njegu kože pronalaze u jednostavnosti, bez suvišnih dodataka i intenzivnih mirisa.',
+  i:'Biljna ulja, Kozje mlijeko, Bademovo ulje',
+  p:'Normalnoj koži, koži sklonoj isušivanju i osobama koje preferiraju proizvode bez dodatih mirisa.',
+  iz:'Ručno izrađen tradicionalnim hladnim postupkom, u malim serijama.',
+  b:'Bez sulfata, sintetičkih boja i sintetičkih mirisa. Bez dodatih mirisnih sastojaka.',
+  m:'cca 100 g',
+  c:'Sapun između korištenja odlagati na rešetkastu posudicu koja omogućava oticanje vode i sušenje sapuna, čime se produžava njegov vijek trajanja.'
+ }
+};
+const slug=n=>n.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/\s+/g,'-');
+const q=new URLSearchParams(location.search).get('p');let i=P.findIndex(p=>slug(p.n)===q);if(i<0)i=0;
+const p=P[i],im=p.img||IMG[p.n],x=X[p.n]||{},pr=P[(i-1+P.length)%P.length],nx=P[(i+1)%P.length];
+document.title='SEKA · '+p.n;document.getElementById('back').href='index.html#p-'+slug(p.n);document.body.style.setProperty('--tint',T[p.n]||'#c9b6e4');
+const ing=p.d.replace(/\.$/,'').split(/,\s*|\s+i\s+(?=[^,]*$)/).map(s=>s.trim()).filter(Boolean);
+const pars=t=>t?t.split('|').map(s=>`<p>${s.trim()}</p>`).join(''):'<p class="soon">Tekst stiže uskoro.</p>';
+const msg=encodeURIComponent(`Zdravo Seka, pišem sa sajta. Zanima me ${p.n}.`);
+const vb='<svg viewBox="0 0 24 24"><path d="M11.4 1.5C8 1.5 4.2 2 2.6 5.3 1.5 7.6 1.5 11 1.6 13.4c.1 2.6.9 5 3.4 6.4v3a.6.6 0 0 0 1 .4l2.7-2.8c1 .1 2 .1 3 .1 3.3 0 7-.6 8.6-3.8 1.1-2.3 1.2-5.6 1-8-.1-2.6-1-5.2-3.6-6.4C16.4 1.6 13.7 1.5 11.4 1.5z" fill="#7360f2"/><path d="M8.3 6.2c.3-.2.8-.2 1 .1l1.1 1.6c.2.3.2.8-.1 1l-.6.5c-.2.2-.2.4-.1.7.6 1.3 1.6 2.3 2.9 2.9.3.1.5.1.7-.1l.5-.6c.3-.3.7-.3 1-.1l1.6 1.1c.3.2.4.7.1 1l-.6.7c-.5.6-1.3.8-2 .5-2.7-1.1-4.8-3.2-5.9-5.9-.3-.7-.1-1.5.5-2l.6-.6z" fill="#fff"/></svg>';
+const wa='<svg viewBox="0 0 24 24"><path d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2z" fill="#25d366"/><path d="M8.6 7.1c.2-.4.4-.4.7-.4h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.2.3 0 .6.7 1.2 1.7 2.1 3 2.7.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.2.5.3.1.3.1.9-.2 1.5-.3.6-1.4 1.1-1.9 1.2-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-2.9-1.3-4.8-4.2-5-4.4-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5z" fill="#fff"/></svg>';
+document.getElementById('app').innerHTML=`<div class="pg"><div class="im">${im?`<img src="${im}" alt="SEKA ${p.n}">`:`<div class="ph"><b>${p.n[0]}</b><small>Slika uskoro</small></div>`}</div>
+<div class="tx"><span class="chip">${x.t||p.t}</span><h1>${p.n}</h1><span class="k">${x.s||p.k}</span>
+${x.o?`<div class="bl lead">${pars(x.o)}</div>`:''}
+<div class="bl"><h2>${x.i?'Istaknuti sastojci':'Sastojci'}</h2><ul class="ing">${(x.i?x.i.split(/,\s*/):ing).map(s=>`<li>${s.charAt(0).toUpperCase()+s.slice(1)}</li>`).join('')}</ul></div>
+${x.p?`<div class="bl"><h2>Preporučuje se</h2><p>${x.p}</p></div>`:''}${x.mn?`<div class="bl"><h2>Mirisne note</h2><p>${x.mn}</p></div>`:''}${x.na?`<div class="bl"><h2>Namjena</h2><p>${x.na}</p></div>`:''}
+${(x.iz||x.b||x.m)?`<div class="bl"><div class="facts">${x.iz?`<div><svg viewBox="0 0 24 24"><path d="M7 11V6a2 2 0 1 1 4 0v5M11 10V4a2 2 0 1 1 4 0v6M15 10V6a2 2 0 1 1 4 0v7a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L3 13a2 2 0 0 1 3.4-2L7 12"/></svg><small>Izrada</small><span>${x.iz}</span></div>`:''}${x.b?`<div><svg viewBox="0 0 24 24"><path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/><path d="M4 4l16 16"/></svg><small>Bez</small><span>${x.b}</span></div>`:''}${x.m?`<div><svg viewBox="0 0 24 24"><path d="M6 8h12l2 12H4z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><small>${x.ml||'Neto masa'}</small><span>${x.m}</span></div>`:''}</div></div>`:''}
+${x.u?`<div class="bl"><h2>Način upotrebe</h2>${pars(x.u)}</div>`:''}
+${x.c?`<div class="bl"><h2>Preporuka za čuvanje</h2><p>${x.c}</p></div>`:''}${x.w?`<p class="warn"><svg viewBox="0 0 24 24"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17h.01"/></svg>${x.w}</p>`:''}
+${!x.o&&!x.p&&!x.na?`<div class="bl"><h2>O proizvodu</h2><p class="soon">Tekst stiže uskoro.</p></div>`:''}
+<div class="ct"><a class="cb" href="viber://chat?number=%2B38765430515">${vb}Pitaj Seku na Viber</a><a class="cb" href="https://wa.me/38765430515?text=${msg}">${wa}WhatsApp</a></div></div></div>
+<nav class="pn" aria-label="Ostali proizvodi"><a href="proizvod.html?p=${slug(pr.n)}"><small>← Prethodni</small><b>${pr.n}</b></a><a class="nx" href="proizvod.html?p=${slug(nx.n)}"><small>Sljedeći →</small><b>${nx.n}</b></a></nav>`;
+</script>
+<script>
+/* bočna dugmad miša (nazad / naprijed) i Alt+strelice */
+(()=>{const back=()=>{location.href=document.getElementById('back').href},fwd=()=>{const n=document.querySelector('.pn .nx');if(n)location.href=n.href};
+addEventListener('mouseup',e=>{if(e.button===3){e.preventDefault();back()}else if(e.button===4){e.preventDefault();fwd()}});
+addEventListener('mousedown',e=>{if(e.button===3||e.button===4)e.preventDefault()});
+addEventListener('keydown',e=>{if(e.altKey&&e.key==='ArrowLeft'){e.preventDefault();back()}else if(e.altKey&&e.key==='ArrowRight'){e.preventDefault();fwd()}});})();
+</script>
+<script>document.querySelectorAll(".yr").forEach(e=>e.textContent=new Date().getFullYear())</script>
+<script>
+/* VIBER: na telefonu radi viber://add (broj bez +), na računaru viber://chat (sa +) */
+(()=>{const m=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const u=m?'viber://add?number=38765430515':'viber://chat?number=%2B38765430515';
+const fix=()=>document.querySelectorAll('a[href^="viber://"]').forEach(a=>a.href=u);fix();setTimeout(fix,500)})();
+</script>
+</body>
+</html>
